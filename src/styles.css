@@ -140,3 +140,16 @@ body {
 .word-row:active { background: #f0fdfa; }
 .word-row-right { display: flex; align-items: center; gap: 8px; }
 .word-row .chev { color: var(--muted); font-size: 20px; line-height: 1; }
+
+/* ---- Study screen: compact card + own-scroll word list ---- */
+.card { height: 238px; }
+.card-face { padding: 16px; gap: 7px; }
+.german { font-size: 26px; }
+.pron { font-size: 20px; }
+.meaning { font-size: 22px; }
+.example { font-size: 17px; }
+.screen.study-screen { height: 100dvh; display: flex; flex-direction: column; overflow: hidden; padding-bottom: 10px; }
+.session-list { flex: 1; overflow-y: auto; margin-top: 16px; border-top: 1px solid var(--border); padding-top: 8px; -webkit-overflow-scrolling: touch; }
+.session-list-title { font-size: 13px; color: var(--muted); margin: 2px 0 8px; }
+.list-subhead { position: sticky; top: -9px; background: var(--bg); margin: 0; padding: 8px 0 6px; font-size: 14px; color: var(--teal-dark); z-index: 1; }
+.word-row.current { border-color: var(--teal); background: #f0fdfa; box-shadow: 0 0 0 1px var(--teal); }
