@@ -101,3 +101,28 @@ body {
 .rate.again { border-color: #fca5a5; background: #fef2f2; }
 .rate.hard { border-color: #fcd34d; background: #fffbeb; }
 .rate.know { border-color: #6ee7b7; background: #ecfdf5; }
+
+/* ---- Home screen v2 ---- */
+.hero { background: linear-gradient(135deg, #0f766e, #14b8a6); color: #fff; border-radius: 20px; padding: 20px; margin-bottom: 14px; }
+.hero-date { margin: 0; font-size: 13px; opacity: .85; text-transform: uppercase; letter-spacing: .04em; }
+.hero h1 { margin: 6px 0 2px; font-size: 28px; }
+.hero-sub { margin: 0 0 10px; opacity: .95; }
+.hero-enc { margin: 0; font-size: 14px; opacity: .92; }
+.hero-enc-fa { margin: 4px 0 0; font-size: 15px; opacity: .95; }
+.today-panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; }
+.today-row { display: flex; justify-content: space-between; align-items: baseline; }
+.today-row.small { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.today-label { font-weight: 600; }
+.today-value { font-weight: 700; color: var(--teal-dark); }
+.mini-bar.big { height: 10px; margin-top: 10px; }
+.stat-chips { display: flex; gap: 8px; margin-bottom: 4px; }
+.chip { flex: 1; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; display: flex; flex-direction: column; }
+.chip strong { font-size: 20px; color: var(--teal-dark); }
+.chip span { font-size: 12px; color: var(--muted); }
+.continue-card { display: flex; align-items: center; gap: 10px; width: 100%; margin: 12px 0 0; padding: 15px 16px; background: #f0fdfa; border: 1px solid #5eead4; border-radius: 14px; cursor: pointer; text-align: left; font-size: 15px; color: var(--text); justify-content: space-between; }
+.continue-card small { color: var(--muted); }
+.chapter-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.due-badge { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.done-badge { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.chapter-topics { font-size: 13px; color: var(--muted); }
+.search-box { margin-top: 16px; }
