@@ -1,0 +1,1132 @@
+{
+  "id": "kapitel-9",
+  "title": "Kapitel 9 – Wichtige Wörter",
+  "wordCount": 125,
+  "words": [
+    {
+      "id": "kapitel-9-w001",
+      "num": 1,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. abschalten",
+      "pronunciationFa": "آپ شال تن",
+      "meaningFa": "خاموش کردن، قطع کردن",
+      "exampleDe": "Bitte schalten Sie das Gerät ab."
+    },
+    {
+      "id": "kapitel-9-w002",
+      "num": 2,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "anfallen",
+      "pronunciationFa": "آن فا لن",
+      "meaningFa": "پیش آمدن، ایجاد شدن (هزینه یا کار)",
+      "exampleDe": "Es fallen zusätzliche Kosten an."
+    },
+    {
+      "id": "kapitel-9-w003",
+      "num": 3,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Aufnahme, ‑n",
+      "pronunciationFa": "آوف نا مِ",
+      "meaningFa": "عکس، ضبط؛ پذیرش",
+      "exampleDe": "Die Aufnahme zeigt den Schaden."
+    },
+    {
+      "id": "kapitel-9-w004",
+      "num": 4,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "begeistert",
+      "pronunciationFa": "به گای س تِرت",
+      "meaningFa": "مشتاق، هیجان زده",
+      "exampleDe": "Die Kunden sind begeistert."
+    },
+    {
+      "id": "kapitel-9-w005",
+      "num": 5,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. beheben",
+      "pronunciationFa": "به ه ِبن",
+      "meaningFa": "برطرف کردن",
+      "exampleDe": "Der Techniker behebt den Fehler."
+    },
+    {
+      "id": "kapitel-9-w006",
+      "num": 6,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. beschädigen",
+      "pronunciationFa": "به ِش دی گن",
+      "meaningFa": "آسیب زدن به",
+      "exampleDe": "Der Transport hat das Paket beschädigt."
+    },
+    {
+      "id": "kapitel-9-w007",
+      "num": 7,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "der Dienstleister, –",
+      "pronunciationFa": "دینست الیس تِر",
+      "meaningFa": "ارائه دهنده ی خدمات (مرد)",
+      "exampleDe": "Der Dienstleister kommt morgen."
+    },
+    {
+      "id": "kapitel-9-w008",
+      "num": 8,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Dienstleisterin, ‑nen",
+      "pronunciationFa": "دینست الیس ِت رین",
+      "meaningFa": "ارائه دهنده ی خدمات (زن)",
+      "exampleDe": "Die Dienstleisterin repariert die Maschine."
+    },
+    {
+      "id": "kapitel-9-w009",
+      "num": 9,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "das Display, ‑s",
+      "pronunciationFa": "دیس پلِی",
+      "meaningFa": "نمایشگر",
+      "exampleDe": "Das Display zeigt einen Fehler."
+    },
+    {
+      "id": "kapitel-9-w010",
+      "num": 10,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. einstellen",
+      "pronunciationFa": "آین اش ِت لن",
+      "meaningFa": "تنظیم کردن؛ متوقف کردن",
+      "exampleDe": "Stellen Sie die Temperatur ein."
+    },
+    {
+      "id": "kapitel-9-w011",
+      "num": 11,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "das Elektronikmodul, ‑e",
+      "pronunciationFa": "ا ِلِک ترو نیک مو دول",
+      "meaningFa": "ماژول الکترونیکی",
+      "exampleDe": "Das Elektronikmodul ist defekt."
+    },
+    {
+      "id": "kapitel-9-w012",
+      "num": 12,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. erkennen",
+      "pronunciationFa": "اِر ِک نن",
+      "meaningFa": "شناختن، تشخیص دادن",
+      "exampleDe": "Ich erkenne das Problem sofort."
+    },
+    {
+      "id": "kapitel-9-w013",
+      "num": 13,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "erscheinen",
+      "pronunciationFa": "اِر شای نن",
+      "meaningFa": "ظاهر شدن؛ به نظر رسیدن",
+      "exampleDe": "Eine Fehlermeldung erscheint."
+    },
+    {
+      "id": "kapitel-9-w014",
+      "num": 14,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "das Fachgeschäft, ‑e",
+      "pronunciationFa": "فاخ ِگ ِشفت",
+      "meaningFa": "فروشگاه تخصصی",
+      "exampleDe": "Ich kaufe im Fachgeschäft."
+    },
+    {
+      "id": "kapitel-9-w015",
+      "num": 15,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "fehlerhaft",
+      "pronunciationFa": "ِف لِر هافت",
+      "meaningFa": "معیوب، دارای اشکال",
+      "exampleDe": "Die Lieferung ist fehlerhaft."
+    },
+    {
+      "id": "kapitel-9-w016",
+      "num": 16,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "den Geist aufgeben",
+      "pronunciationFa": "دِن گایست آوف ِگ بن",
+      "meaningFa": "از کار افتادن (محاوره)",
+      "exampleDe": "Der Fernseher gibt den Geist auf."
+    },
+    {
+      "id": "kapitel-9-w017",
+      "num": 17,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "glücklicherweise",
+      "pronunciationFa": "گلی کلی ِشر وای زه",
+      "meaningFa": "خوشبختانه",
+      "exampleDe": "Glücklicherweise ist nichts passiert."
+    },
+    {
+      "id": "kapitel-9-w018",
+      "num": 18,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Großwäscherei, ‑en",
+      "pronunciationFa": "گروس و ِ ِش رای",
+      "meaningFa": "رخت شویی صنعتی",
+      "exampleDe": "Die Großwäscherei wäscht Hotelwäsche."
+    },
+    {
+      "id": "kapitel-9-w019",
+      "num": 19,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Herstellerfirma, ‑firmen",
+      "pronunciationFa": "هِر اش ِت لِر فیر ما",
+      "meaningFa": "شرکت سازنده",
+      "exampleDe": "Die Herstellerfirma ersetzt das Teil."
+    },
+    {
+      "id": "kapitel-9-w020",
+      "num": 20,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "jdn. konfrontieren mit (+ Dat.)",
+      "pronunciationFa": "کون فرون تی رن میت",
+      "meaningFa": "(کسی را) با چیزی روبه رو کردن",
+      "exampleDe": "Ich konfrontiere ihn mit dem Fehler."
+    },
+    {
+      "id": "kapitel-9-w021",
+      "num": 21,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "lieferbar",
+      "pronunciationFa": "لی فِر بار",
+      "meaningFa": "قابل تحویل، موجود",
+      "exampleDe": "Der Artikel ist sofort lieferbar."
+    },
+    {
+      "id": "kapitel-9-w022",
+      "num": 22,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "der Mangel, \"–",
+      "pronunciationFa": "مان گِل",
+      "meaningFa": "نقص",
+      "exampleDe": "Das Gerät hat einen Mangel."
+    },
+    {
+      "id": "kapitel-9-w023",
+      "num": 23,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "das Modul, ‑e",
+      "pronunciationFa": "مو دول",
+      "meaningFa": "ماژول، قطعه ی مستقل",
+      "exampleDe": "Das Modul muss getauscht werden."
+    },
+    {
+      "id": "kapitel-9-w024",
+      "num": 24,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "der Monteur, ‑e",
+      "pronunciationFa": "مون تُر",
+      "meaningFa": "تعمیرکار، نصاب (مرد)",
+      "exampleDe": "Der Monteur installiert die Heizung."
+    },
+    {
+      "id": "kapitel-9-w025",
+      "num": 25,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Monteurin, ‑nen",
+      "pronunciationFa": "مون ُت رین",
+      "meaningFa": "تعمیرکار، نصاب (زن)",
+      "exampleDe": "Die Monteurin kommt um 9 Uhr."
+    },
+    {
+      "id": "kapitel-9-w026",
+      "num": 26,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. nachbestellen",
+      "pronunciationFa": "ناخ به ش ِت لن",
+      "meaningFa": "دوباره سفارش دادن",
+      "exampleDe": "Wir bestellen Handtücher nach."
+    },
+    {
+      "id": "kapitel-9-w027",
+      "num": 27,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "ein Problem beheben",
+      "pronunciationFa": "آین پرو بلِم به ه ِبن",
+      "meaningFa": "مشکلی را برطرف کردن",
+      "exampleDe": "Wir beheben das Problem schnell."
+    },
+    {
+      "id": "kapitel-9-w028",
+      "num": 28,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "der Retourenschein, ‑e",
+      "pronunciationFa": "ر ِتو رِن شاین",
+      "meaningFa": "برگه ی مرجوعی کاال",
+      "exampleDe": "Legen Sie den Retourenschein bei."
+    },
+    {
+      "id": "kapitel-9-w029",
+      "num": 29,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Serviceleistung, ‑en",
+      "pronunciationFa": "ِسر ویس الیس تونگ",
+      "meaningFa": "خدمات پس از فروش",
+      "exampleDe": "Die Serviceleistung ist kostenlos."
+    },
+    {
+      "id": "kapitel-9-w030",
+      "num": 30,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "die Textilie, ‑n",
+      "pronunciationFa": "تِک ستی ل ِی",
+      "meaningFa": "منسوجات",
+      "exampleDe": "Die Textilien sind aus Baumwolle."
+    },
+    {
+      "id": "kapitel-9-w031",
+      "num": 31,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "umsonst",
+      "pronunciationFa": "اوم ُزنست",
+      "meaningFa": "مجانی؛ بیهوده",
+      "exampleDe": "Die Lieferung ist umsonst."
+    },
+    {
+      "id": "kapitel-9-w032",
+      "num": 32,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. verfärben",
+      "pronunciationFa": "فِر فِر بن",
+      "meaningFa": "تغییر رنگ دادن",
+      "exampleDe": "Die Wäsche hat sich verfärbt."
+    },
+    {
+      "id": "kapitel-9-w033",
+      "num": 33,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. versalzen",
+      "pronunciationFa": "فِر زال تسن",
+      "meaningFa": "بیش از حد نمک زدن",
+      "exampleDe": "Der Koch versalzt die Suppe."
+    },
+    {
+      "id": "kapitel-9-w034",
+      "num": 34,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "sich verspäten",
+      "pronunciationFa": "فِر ش ِپ تن",
+      "meaningFa": "دیر کردن",
+      "exampleDe": "Der Lieferant verspätet sich."
+    },
+    {
+      "id": "kapitel-9-w035",
+      "num": 35,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "jdm. etw. versprechen",
+      "pronunciationFa": "فِر شپر ِخن",
+      "meaningFa": "به کسی قولی دادن",
+      "exampleDe": "Ich verspreche Ihnen schnelle Hilfe."
+    },
+    {
+      "id": "kapitel-9-w036",
+      "num": 36,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. zerbrechen",
+      "pronunciationFa": "ت ِسر بر ِخن",
+      "meaningFa": "شکستن",
+      "exampleDe": "Das Glas ist zerbrochen."
+    },
+    {
+      "id": "kapitel-9-w037",
+      "num": 37,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. zerkratzen",
+      "pronunciationFa": "ت ِسر کرا تسن",
+      "meaningFa": "خراشیدن",
+      "exampleDe": "Der Tisch ist zerkratzt."
+    },
+    {
+      "id": "kapitel-9-w038",
+      "num": 38,
+      "subsection": "A Fehler und Mängel bei Waren",
+      "german": "etw. zerreißen",
+      "pronunciationFa": "ت ِسر رای سن",
+      "meaningFa": "پاره کردن",
+      "exampleDe": "Das Tuch ist zerrissen."
+    },
+    {
+      "id": "kapitel-9-w039",
+      "num": 39,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "Abhilfe schaffen",
+      "pronunciationFa": "آپ هیل فه شا فن",
+      "meaningFa": "چاره اندیشی کردن، رفع مشکل کردن",
+      "exampleDe": "Wir schaffen schnell Abhilfe."
+    },
+    {
+      "id": "kapitel-9-w040",
+      "num": 40,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "allerdings",
+      "pronunciationFa": "آ لِر دینگس",
+      "meaningFa": "البته، با این حال",
+      "exampleDe": "Das Gerät ist gut, allerdings teuer."
+    },
+    {
+      "id": "kapitel-9-w041",
+      "num": 41,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "etw. bedauern",
+      "pronunciationFa": "به داو ِرن",
+      "meaningFa": "متأسف بودن",
+      "exampleDe": "Wir bedauern den Fehler."
+    },
+    {
+      "id": "kapitel-9-w042",
+      "num": 42,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "zu unserem Bedauern",
+      "pronunciationFa": "تسو اون ز ِرِم به داو ِرن",
+      "meaningFa": "متأسفانه (به تأسف ما)",
+      "exampleDe": "Zu unserem Bedauern ist die Ware nicht da."
+    },
+    {
+      "id": "kapitel-9-w043",
+      "num": 43,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "etw. bestätigen",
+      "pronunciationFa": "به ش ِت تی گن",
+      "meaningFa": "تأیید کردن",
+      "exampleDe": "Wir bestätigen Ihre Bestellung."
+    },
+    {
+      "id": "kapitel-9-w044",
+      "num": 44,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "die Dunstabzugshaube, ‑n",
+      "pronunciationFa": "دونست آپ تسوگس هاو به",
+      "meaningFa": "هود آشپزخانه",
+      "exampleDe": "Die Dunstabzugshaube ist laut."
+    },
+    {
+      "id": "kapitel-9-w045",
+      "num": 45,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "eintreffen",
+      "pronunciationFa": "آین تِر فن",
+      "meaningFa": "رسیدن (مثالً کاال)",
+      "exampleDe": "Die Ware trifft morgen ein."
+    },
+    {
+      "id": "kapitel-9-w046",
+      "num": 46,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "der Eingang, \"-e",
+      "pronunciationFa": "آین گانگ",
+      "meaningFa": "ورودی؛ دریافت",
+      "exampleDe": "Der Eingang der Ware ist am Montag."
+    },
+    {
+      "id": "kapitel-9-w047",
+      "num": 47,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "den Eingang bestätigen",
+      "pronunciationFa": "دِن آین گانگ به ش ِت تی گن",
+      "meaningFa": "دریافت را تأیید کردن",
+      "exampleDe": "Wir bestätigen den Eingang der Bestellung."
+    },
+    {
+      "id": "kapitel-9-w048",
+      "num": 48,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "die Flamme, ‑n",
+      "pronunciationFa": "فال مِ",
+      "meaningFa": "شعله",
+      "exampleDe": "Die Flamme ist zu groß."
+    },
+    {
+      "id": "kapitel-9-w049",
+      "num": 49,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "der Gefrierschrank, \"-e",
+      "pronunciationFa": "ِگ فریر شرانک",
+      "meaningFa": "فریزر",
+      "exampleDe": "Der Gefrierschrank ist kaputt."
+    },
+    {
+      "id": "kapitel-9-w050",
+      "num": 50,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "sich herausstellen",
+      "pronunciationFa": "ه ِراوس اش ِت لن",
+      "meaningFa": "معلوم شدن",
+      "exampleDe": "Es stellt sich heraus, dass ein Teil fehlt."
+    },
+    {
+      "id": "kapitel-9-w051",
+      "num": 51,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "lieferbar",
+      "pronunciationFa": "لی فِر بار",
+      "meaningFa": "قابل تحویل",
+      "exampleDe": "Der Artikel ist lieferbar."
+    },
+    {
+      "id": "kapitel-9-w052",
+      "num": 52,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "der Lieferschein, ‑e",
+      "pronunciationFa": "لی فِر شاین",
+      "meaningFa": "برگه ی تحویل کاال",
+      "exampleDe": "Der Lieferschein liegt im Paket."
+    },
+    {
+      "id": "kapitel-9-w053",
+      "num": 53,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "etw. nachliefern",
+      "pronunciationFa": "ناخ لی فِرن",
+      "meaningFa": "بعداً تحویل دادن",
+      "exampleDe": "Wir liefern das Teil nach."
+    },
+    {
+      "id": "kapitel-9-w054",
+      "num": 54,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "umgehend",
+      "pronunciationFa": "اوم ِگ هِنت",
+      "meaningFa": "فوراً",
+      "exampleDe": "Bitte antworten Sie umgehend."
+    },
+    {
+      "id": "kapitel-9-w055",
+      "num": 55,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "verfügbar",
+      "pronunciationFa": "فِر فیگ بار",
+      "meaningFa": "موجود، در دسترس",
+      "exampleDe": "Das Produkt ist nicht verfügbar."
+    },
+    {
+      "id": "kapitel-9-w056",
+      "num": 56,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "das Versehen, –",
+      "pronunciationFa": "فِر ز ِئن",
+      "meaningFa": "اشتباه سهوی",
+      "exampleDe": "Das war ein Versehen."
+    },
+    {
+      "id": "kapitel-9-w057",
+      "num": 57,
+      "subsection": "B Lieferungen an das Hotel Weserblick",
+      "german": "die Warenkontrolle, ‑n",
+      "pronunciationFa": "وا رِن کون ت ُر له",
+      "meaningFa": "کنترل کاال",
+      "exampleDe": "Die Warenkontrolle ist im Lager."
+    },
+    {
+      "id": "kapitel-9-w058",
+      "num": 58,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Anfahrt, ‑en",
+      "pronunciationFa": "آن فارت",
+      "meaningFa": "مسیر رفتن؛ هزینه ی رفت وآمد",
+      "exampleDe": "Die Anfahrt kostet 30 Euro."
+    },
+    {
+      "id": "kapitel-9-w059",
+      "num": 59,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Anschaffung, ‑en",
+      "pronunciationFa": "آن شا فونگ",
+      "meaningFa": "خرید (کاالی بادوام)",
+      "exampleDe": "Die Anschaffung war teuer."
+    },
+    {
+      "id": "kapitel-9-w060",
+      "num": 60,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Aufpreis, ‑e",
+      "pronunciationFa": "آوف پرایس",
+      "meaningFa": "مبلغ اضافی",
+      "exampleDe": "Dafür zahlen Sie einen Aufpreis."
+    },
+    {
+      "id": "kapitel-9-w061",
+      "num": 61,
+      "subsection": "C Richtig reklamieren",
+      "german": "ausgehen von (+ Dat.)",
+      "pronunciationFa": "آوس ِگ ئن فون",
+      "meaningFa": "فرض کردن؛ ناشی شدن از",
+      "exampleDe": "Wir gehen von einem Defekt aus."
+    },
+    {
+      "id": "kapitel-9-w062",
+      "num": 62,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. beinhalten",
+      "pronunciationFa": "به این هال تن",
+      "meaningFa": "شامل بودن",
+      "exampleDe": "Der Preis beinhaltet die Montage."
+    },
+    {
+      "id": "kapitel-9-w063",
+      "num": 63,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. beseitigen",
+      "pronunciationFa": "به زای تی گن",
+      "meaningFa": "برطرف کردن",
+      "exampleDe": "Wir beseitigen den Mangel."
+    },
+    {
+      "id": "kapitel-9-w064",
+      "num": 64,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Beteiligung, ‑en",
+      "pronunciationFa": "به تای لی گونگ",
+      "meaningFa": "مشارکت، سهم (در هزینه)",
+      "exampleDe": "Wir verlangen keine Beteiligung an den Kosten."
+    },
+    {
+      "id": "kapitel-9-w065",
+      "num": 65,
+      "subsection": "C Richtig reklamieren",
+      "german": "defekt",
+      "pronunciationFa": "د ِفِکت",
+      "meaningFa": "خراب",
+      "exampleDe": "Das Gerät ist defekt."
+    },
+    {
+      "id": "kapitel-9-w066",
+      "num": 66,
+      "subsection": "C Richtig reklamieren",
+      "german": "erfolgen",
+      "pronunciationFa": "اِر فُل گن",
+      "meaningFa": "انجام شدن، صورت گرفتن",
+      "exampleDe": "Die Lieferung erfolgt morgen."
+    },
+    {
+      "id": "kapitel-9-w067",
+      "num": 67,
+      "subsection": "C Richtig reklamieren",
+      "german": "das Fachgeschäft, ‑e",
+      "pronunciationFa": "فاخ ِگ ِشفت",
+      "meaningFa": "فروشگاه تخصصی",
+      "exampleDe": "Das Fachgeschäft berät gut."
+    },
+    {
+      "id": "kapitel-9-w068",
+      "num": 68,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Fehlercode, ‑s",
+      "pronunciationFa": "ِف لِر کُد",
+      "meaningFa": "کد خطا",
+      "exampleDe": "Das Display zeigt einen Fehlercode."
+    },
+    {
+      "id": "kapitel-9-w069",
+      "num": 69,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Frachtkosten (Pl.)",
+      "pronunciationFa": "فراخت کُس تن",
+      "meaningFa": "هزینه ی حمل بار",
+      "exampleDe": "Die Frachtkosten zahlt der Kunde."
+    },
+    {
+      "id": "kapitel-9-w070",
+      "num": 70,
+      "subsection": "C Richtig reklamieren",
+      "german": "freiwillig",
+      "pronunciationFa": "فرای وی لیش",
+      "meaningFa": "داوطلبانه",
+      "exampleDe": "Das ist ein freiwilliger Service."
+    },
+    {
+      "id": "kapitel-9-w071",
+      "num": 71,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Garantie, ‑n",
+      "pronunciationFa": "گا ران تی",
+      "meaningFa": "گارانتی",
+      "exampleDe": "Das Gerät hat zwei Jahre Garantie."
+    },
+    {
+      "id": "kapitel-9-w072",
+      "num": 72,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Garantieverlängerung, ‑en",
+      "pronunciationFa": "گا ران تی فِر لِن ِگ رونگ",
+      "meaningFa": "تمدید گارانتی",
+      "exampleDe": "Die Garantieverlängerung kostet extra."
+    },
+    {
+      "id": "kapitel-9-w073",
+      "num": 73,
+      "subsection": "C Richtig reklamieren",
+      "german": "gesetzlich",
+      "pronunciationFa": "ِگ زِتس لیش",
+      "meaningFa": "قانونی",
+      "exampleDe": "Es gibt eine gesetzliche Gewährleistung."
+    },
+    {
+      "id": "kapitel-9-w074",
+      "num": 74,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Gesprächsnotiz, ‑en",
+      "pronunciationFa": "ِگ شپرِشس نو تیتس",
+      "meaningFa": "یادداشت گفتگو",
+      "exampleDe": "Ich schreibe eine Gesprächsnotiz."
+    },
+    {
+      "id": "kapitel-9-w075",
+      "num": 75,
+      "subsection": "C Richtig reklamieren",
+      "german": "gewährleisten",
+      "pronunciationFa": "ِگ وِر الیس تن",
+      "meaningFa": "تضمین کردن",
+      "exampleDe": "Wir gewährleisten die Qualität."
+    },
+    {
+      "id": "kapitel-9-w076",
+      "num": 76,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Gewährleistung, ‑en",
+      "pronunciationFa": "ِگ وِر الیس تونگ",
+      "meaningFa": "ضمانت قانونی",
+      "exampleDe": "Die Gewährleistung gilt zwei Jahre."
+    },
+    {
+      "id": "kapitel-9-w077",
+      "num": 77,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Händler, –",
+      "pronunciationFa": "هِند لِر",
+      "meaningFa": "فروشنده، تاجر (مرد)",
+      "exampleDe": "Der Händler tauscht das Gerät um."
+    },
+    {
+      "id": "kapitel-9-w078",
+      "num": 78,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Händlerin, ‑nen",
+      "pronunciationFa": "هِند ِل رین",
+      "meaningFa": "فروشنده، تاجر (زن)",
+      "exampleDe": "Die Händlerin ist sehr freundlich."
+    },
+    {
+      "id": "kapitel-9-w079",
+      "num": 79,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Herstellergarantie, ‑n",
+      "pronunciationFa": "هِر اش ِت لِر گا ران تی",
+      "meaningFa": "گارانتی سازنده",
+      "exampleDe": "Die Herstellergarantie gilt drei Jahre."
+    },
+    {
+      "id": "kapitel-9-w080",
+      "num": 80,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Kaufzeitpunkt, ‑e",
+      "pronunciationFa": "کاوف تسایت پونکت",
+      "meaningFa": "زمان خرید",
+      "exampleDe": "Der Kaufzeitpunkt steht auf der Rechnung."
+    },
+    {
+      "id": "kapitel-9-w081",
+      "num": 81,
+      "subsection": "C Richtig reklamieren",
+      "german": "Kosten übernehmen",
+      "pronunciationFa": "کُس تن ی بهر ِن من",
+      "meaningFa": "هزینه ها را پذیرفتن",
+      "exampleDe": "Die Firma übernimmt die Kosten."
+    },
+    {
+      "id": "kapitel-9-w082",
+      "num": 82,
+      "subsection": "C Richtig reklamieren",
+      "german": "kulant",
+      "pronunciationFa": "کو النت",
+      "meaningFa": "با گذشت، منعطف (در رسیدگی به مشتری)",
+      "exampleDe": "Der Händler ist sehr kulant."
+    },
+    {
+      "id": "kapitel-9-w083",
+      "num": 83,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Kundenservice, ‑s",
+      "pronunciationFa": "کون دِن ِسر ویس",
+      "meaningFa": "خدمات مشتریان",
+      "exampleDe": "Der Kundenservice hilft Ihnen."
+    },
+    {
+      "id": "kapitel-9-w084",
+      "num": 84,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Mängelbeseitigung, ‑en",
+      "pronunciationFa": "ِمن گِل به زای تی گونگ",
+      "meaningFa": "رفع نقص",
+      "exampleDe": "Die Mängelbeseitigung ist kostenlos."
+    },
+    {
+      "id": "kapitel-9-w085",
+      "num": 85,
+      "subsection": "C Richtig reklamieren",
+      "german": "das Missverständnis, ‑se",
+      "pronunciationFa": "میس فِر شتِنت نیس",
+      "meaningFa": "سوءتفاهم",
+      "exampleDe": "Das war ein Missverständnis."
+    },
+    {
+      "id": "kapitel-9-w086",
+      "num": 86,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. nachweisen",
+      "pronunciationFa": "ناخ وای زن",
+      "meaningFa": "با مدرک اثبات کردن",
+      "exampleDe": "Sie müssen den Kauf nachweisen."
+    },
+    {
+      "id": "kapitel-9-w087",
+      "num": 87,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Nachweis, ‑e",
+      "pronunciationFa": "ناخ وایس",
+      "meaningFa": "مدرک، سند اثبات",
+      "exampleDe": "Bitte legen Sie einen Nachweis vor."
+    },
+    {
+      "id": "kapitel-9-w088",
+      "num": 88,
+      "subsection": "C Richtig reklamieren",
+      "german": "ordnungsgemäß",
+      "pronunciationFa": "اُرد نونگس ِگ ماس",
+      "meaningFa": "طبق مقررات، درست و اصولی",
+      "exampleDe": "Das Gerät wurde ordnungsgemäß installiert."
+    },
+    {
+      "id": "kapitel-9-w089",
+      "num": 89,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. reklamieren",
+      "pronunciationFa": "ر ِکال می رن",
+      "meaningFa": "(درباره ی کاال) اعتراض یا شکایت کردن",
+      "exampleDe": "Ich reklamiere die Ware."
+    },
+    {
+      "id": "kapitel-9-w090",
+      "num": 90,
+      "subsection": "C Richtig reklamieren",
+      "german": "verantwortlich für (+ Akk.)",
+      "pronunciationFa": "فِر آنت ورت لیش فور",
+      "meaningFa": "مسئول (برای)",
+      "exampleDe": "Wer ist dafür verantwortlich?"
+    },
+    {
+      "id": "kapitel-9-w091",
+      "num": 91,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Verlängerung, ‑en",
+      "pronunciationFa": "فِر لِن ِگ رونگ",
+      "meaningFa": "تمدید",
+      "exampleDe": "Die Verlängerung ist möglich."
+    },
+    {
+      "id": "kapitel-9-w092",
+      "num": 92,
+      "subsection": "C Richtig reklamieren",
+      "german": "jdm. etw. versichern",
+      "pronunciationFa": "فِر زی ِشرن",
+      "meaningFa": "به کسی اطمینان دادن",
+      "exampleDe": "Ich versichere Ihnen, dass wir helfen."
+    },
+    {
+      "id": "kapitel-9-w093",
+      "num": 93,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Zustand (Sg.)",
+      "pronunciationFa": "تسو اشتانت",
+      "meaningFa": "وضعیت، حالت",
+      "exampleDe": "Der Zustand der Ware ist gut."
+    },
+    {
+      "id": "kapitel-9-w094",
+      "num": 94,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Enttäuschung, ‑en",
+      "pronunciationFa": "اِنت تُی شونگ",
+      "meaningFa": "ناامیدی",
+      "exampleDe": "Die Enttäuschung war groß."
+    },
+    {
+      "id": "kapitel-9-w095",
+      "num": 95,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Erstattung, ‑en",
+      "pronunciationFa": "اِر شتا تونگ",
+      "meaningFa": "بازپرداخت",
+      "exampleDe": "Sie bekommen eine Erstattung."
+    },
+    {
+      "id": "kapitel-9-w096",
+      "num": 96,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. einhalten",
+      "pronunciationFa": "آین هال تن",
+      "meaningFa": "رعایت کردن",
+      "exampleDe": "Wir halten die Frist ein."
+    },
+    {
+      "id": "kapitel-9-w097",
+      "num": 97,
+      "subsection": "C Richtig reklamieren",
+      "german": "in jedem Fall",
+      "pronunciationFa": "این ِی دِم فال",
+      "meaningFa": "در هر صورت",
+      "exampleDe": "In jedem Fall melden wir uns."
+    },
+    {
+      "id": "kapitel-9-w098",
+      "num": 98,
+      "subsection": "C Richtig reklamieren",
+      "german": "generell",
+      "pronunciationFa": "ِگ ِن رِل",
+      "meaningFa": "به طور کلی",
+      "exampleDe": "Generell sind wir zufrieden."
+    },
+    {
+      "id": "kapitel-9-w099",
+      "num": 99,
+      "subsection": "C Richtig reklamieren",
+      "german": "klagen über (+ Akk.)",
+      "pronunciationFa": "کال گن ی بهر",
+      "meaningFa": "شکایت کردن از",
+      "exampleDe": "Viele Kunden klagen über den Lärm."
+    },
+    {
+      "id": "kapitel-9-w100",
+      "num": 100,
+      "subsection": "C Richtig reklamieren",
+      "german": "die Meckerei (Sg.)",
+      "pronunciationFa": "م ِ ِک رای",
+      "meaningFa": "غرغر، گله ی بی مورد",
+      "exampleDe": "Das ist nur Meckerei."
+    },
+    {
+      "id": "kapitel-9-w101",
+      "num": 101,
+      "subsection": "C Richtig reklamieren",
+      "german": "offensichtlich",
+      "pronunciationFa": "ا ُفِن زیش تلیش",
+      "meaningFa": "آشکارا",
+      "exampleDe": "Das Gerät ist offensichtlich kaputt."
+    },
+    {
+      "id": "kapitel-9-w102",
+      "num": 102,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Pauschalurlaub, ‑e",
+      "pronunciationFa": "پاو شال اور الوپ",
+      "meaningFa": "تعطیالت تور (همه چیز شامل)",
+      "exampleDe": "Wir buchen einen Pauschalurlaub."
+    },
+    {
+      "id": "kapitel-9-w103",
+      "num": 103,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Reiseveranstalter, –",
+      "pronunciationFa": "رای ز ِفِر آن شتال تِر",
+      "meaningFa": "برگزارکننده ی تور",
+      "exampleDe": "Der Reiseveranstalter ist verantwortlich."
+    },
+    {
+      "id": "kapitel-9-w104",
+      "num": 104,
+      "subsection": "C Richtig reklamieren",
+      "german": "der Schadenersatz (Sg.)",
+      "pronunciationFa": "شا دِن اِر زاتس",
+      "meaningFa": "غرامت",
+      "exampleDe": "Wir fordern Schadenersatz."
+    },
+    {
+      "id": "kapitel-9-w105",
+      "num": 105,
+      "subsection": "C Richtig reklamieren",
+      "german": "Schadenersatz leisten",
+      "pronunciationFa": "شا دِن اِر زاتس الیس تن",
+      "meaningFa": "غرامت پرداختن",
+      "exampleDe": "Die Firma muss Schadenersatz leisten."
+    },
+    {
+      "id": "kapitel-9-w106",
+      "num": 106,
+      "subsection": "C Richtig reklamieren",
+      "german": "jdn. verklagen",
+      "pronunciationFa": "فِر کال گن",
+      "meaningFa": "از کسی شکایت حقوقی کردن",
+      "exampleDe": "Er verklagt die Firma."
+    },
+    {
+      "id": "kapitel-9-w107",
+      "num": 107,
+      "subsection": "C Richtig reklamieren",
+      "german": "etw. verlangen",
+      "pronunciationFa": "فِر الن گن",
+      "meaningFa": "طلب کردن، خواستن",
+      "exampleDe": "Wir verlangen eine Erstattung."
+    },
+    {
+      "id": "kapitel-9-w108",
+      "num": 108,
+      "subsection": "D Terminvereinbarungen",
+      "german": "die Abrechnungssoftware, ‑s",
+      "pronunciationFa": "آپ رِش نونگس ُسفت وِر",
+      "meaningFa": "نرم افزار حسابداری و صدور صورتحساب",
+      "exampleDe": "Die Abrechnungssoftware ist neu."
+    },
+    {
+      "id": "kapitel-9-w109",
+      "num": 109,
+      "subsection": "D Terminvereinbarungen",
+      "german": "der Ansprechpartner, –",
+      "pronunciationFa": "آن شپرِش پارت نر",
+      "meaningFa": "فرد مسئول تماس (مرد)",
+      "exampleDe": "Herr Klein ist mein Ansprechpartner."
+    },
+    {
+      "id": "kapitel-9-w110",
+      "num": 110,
+      "subsection": "D Terminvereinbarungen",
+      "german": "die Ansprechpartnerin, ‑nen",
+      "pronunciationFa": "آن شپرِش پارت ِن رین",
+      "meaningFa": "فرد مسئول تماس (زن)",
+      "exampleDe": "Frau Weber ist meine Ansprechpartnerin."
+    },
+    {
+      "id": "kapitel-9-w111",
+      "num": 111,
+      "subsection": "D Terminvereinbarungen",
+      "german": "der Außendienst (Sg.)",
+      "pronunciationFa": "آو ِسن دینست",
+      "meaningFa": "کار میدانی، ویزیتوری",
+      "exampleDe": "Er arbeitet im Außendienst."
+    },
+    {
+      "id": "kapitel-9-w112",
+      "num": 112,
+      "subsection": "D Terminvereinbarungen",
+      "german": "der Außendienstmitarbeiter, –",
+      "pronunciationFa": "آو ِسن دینست میت آر بای تر",
+      "meaningFa": "کارمند میدانی (مرد)",
+      "exampleDe": "Der Außendienstmitarbeiter besucht Kunden."
+    },
+    {
+      "id": "kapitel-9-w113",
+      "num": 113,
+      "subsection": "D Terminvereinbarungen",
+      "german": "die Außendienstmitarbeiterin, ‑nen",
+      "pronunciationFa": "آو ِسن دینست میت آر بای ِت رین",
+      "meaningFa": "کارمند میدانی (زن)",
+      "exampleDe": "Die Außendienstmitarbeiterin fährt viel."
+    },
+    {
+      "id": "kapitel-9-w114",
+      "num": 114,
+      "subsection": "D Terminvereinbarungen",
+      "german": "der Betriebsarzt, \"-e",
+      "pronunciationFa": "به تریبس آرتست",
+      "meaningFa": "پزشک شرکت (مرد)",
+      "exampleDe": "Der Betriebsarzt macht Impfungen."
+    },
+    {
+      "id": "kapitel-9-w115",
+      "num": 115,
+      "subsection": "D Terminvereinbarungen",
+      "german": "die Betriebsärztin, ‑nen",
+      "pronunciationFa": "به تریبس ارتس تین",
+      "meaningFa": "پزشک شرکت (زن)",
+      "exampleDe": "Die Betriebsärztin berät die Mitarbeiter."
+    },
+    {
+      "id": "kapitel-9-w116",
+      "num": 116,
+      "subsection": "D Terminvereinbarungen",
+      "german": "dazwischenkommen",
+      "pronunciationFa": "دا تسوی ِشن ک ُمن",
+      "meaningFa": "پیش آمدن (مانع)",
+      "exampleDe": "Leider ist etwas dazwischengekommen."
+    },
+    {
+      "id": "kapitel-9-w117",
+      "num": 117,
+      "subsection": "D Terminvereinbarungen",
+      "german": "firmenintern",
+      "pronunciationFa": "فیر ِمن این تِرن",
+      "meaningFa": "داخلی شرکت",
+      "exampleDe": "Das ist eine firmeninterne Regel."
+    },
+    {
+      "id": "kapitel-9-w118",
+      "num": 118,
+      "subsection": "D Terminvereinbarungen",
+      "german": "das Firmenjubiläum, ‑jubiläen",
+      "pronunciationFa": "فیر ِمن یو بی ِل ئوم",
+      "meaningFa": "سالگرد تأسیس شرکت",
+      "exampleDe": "Wir feiern das Firmenjubiläum."
+    },
+    {
+      "id": "kapitel-9-w119",
+      "num": 119,
+      "subsection": "D Terminvereinbarungen",
+      "german": "die Grippeimpfung, ‑en",
+      "pronunciationFa": "گری په ایم پفونگ",
+      "meaningFa": "واکسن آنفلوانزا",
+      "exampleDe": "Die Grippeimpfung ist freiwillig."
+    },
+    {
+      "id": "kapitel-9-w120",
+      "num": 120,
+      "subsection": "D Terminvereinbarungen",
+      "german": "hundertjährig",
+      "pronunciationFa": "هون دِرت ِی ریش",
+      "meaningFa": "صدساله",
+      "exampleDe": "Die Firma ist hundertjährig."
+    },
+    {
+      "id": "kapitel-9-w121",
+      "num": 121,
+      "subsection": "D Terminvereinbarungen",
+      "german": "das Intranet (Sg.)",
+      "pronunciationFa": "این تر نِت",
+      "meaningFa": "اینترانت (شبکه ی داخلی)",
+      "exampleDe": "Die Infos stehen im Intranet."
+    },
+    {
+      "id": "kapitel-9-w122",
+      "num": 122,
+      "subsection": "D Terminvereinbarungen",
+      "german": "etw. wahrnehmen (z. B. einen Termin)",
+      "pronunciationFa": "وار ِن من",
+      "meaningFa": "(قرار) حضور یافتن؛ درک کردن",
+      "exampleDe": "Ich nehme den Termin wahr."
+    },
+    {
+      "id": "kapitel-9-w123",
+      "num": 123,
+      "subsection": "E Meckerei oder Reklamation?",
+      "german": "amüsant",
+      "pronunciationFa": "آ می زانت",
+      "meaningFa": "سرگرم کننده، خنده دار",
+      "exampleDe": "Der Film ist amüsant."
+    },
+    {
+      "id": "kapitel-9-w124",
+      "num": 124,
+      "subsection": "E Meckerei oder Reklamation?",
+      "german": "berechtigt",
+      "pronunciationFa": "به رِش تیگت",
+      "meaningFa": "موجه، بجا",
+      "exampleDe": "Die Reklamation ist berechtigt."
+    },
+    {
+      "id": "kapitel-9-w125",
+      "num": 125,
+      "subsection": "E Meckerei oder Reklamation?",
+      "german": "die Entschädigung, ‑en",
+      "pronunciationFa": "اِنت ِش دی گونگ",
+      "meaningFa": "غرامت، جبران خسارت",
+      "exampleDe": "Wir zahlen eine Entschädigung."
+    }
+  ]
+}
