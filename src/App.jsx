@@ -122,10 +122,18 @@ export default function App() {
   const [progress, setProgress] = useState(loadProgress)
   const [session, setSession] = useState(null)
   const [query, setQuery] = useState('')
+  const [showPracticeList, setShowPracticeList] = useState(false)
   const [activity] = useState(loadActivity)
 
   const dueWords = useMemo(() => allWords.filter((w) => isDue(progress[w.id])), [progress])
   const bookmarked = useMemo(() => allWords.filter((w) => progress[w.id]?.bookmarked), [progress])
+  const needsPractice = useMemo(() => allWords.filter((w) => {
+    const e = progress[w.id]
+    if (!e || !e.seen) return false
+    return e.lastRating === 'again' || e.lastRating === 'hard' || (!e.lastRating && e.box === 0)
+  }), [progress])
+  const dontKnow = needsPractice.filter((w) => progress[w.id].lastRating !== 'hard')
+  const hardWords = needsPractice.filter((w) => progress[w.id].lastRating === 'hard')
   const learnedCount = useMemo(() => allWords.filter((w) => progress[w.id]?.seen).length, [progress])
   const todayCount = activity[todayStr()] || 0
   const streak = streakDays(activity)
@@ -142,6 +150,28 @@ export default function App() {
   }, [query])
 
   const startChapter = (c) => setSession({ title: c.title, chapterId: c.id, queue: c.words.map((w) => wordById[w.id]) })
+
+  if (showPracticeList) {
+    return (
+      <div className="screen">
+        <div className="topbar">
+          <button className="back" onClick={() => setShowPracticeList(false)}>← Home</button>
+          <span className="session-title">Needs practice</span>
+          <span className="count">{needsPractice.length}</span>
+        </div>
+        <p className="muted list-intro">Words you rated ❌ Don't know or 🤔 Hard. They also come back automatically in "Due today" — tomorrow for Don't know, in 2 days for Hard — but you can practise them right now:</p>
+        <button className="primary" onClick={() => { setShowPracticeList(false); setSession({ title: 'Needs practice', queue: [...needsPractice] }) }}>Practice all {needsPractice.length} words now</button>
+        {dontKnow.length > 0 && <h3 className="list-group">❌ Don't know ({dontKnow.length})</h3>}
+        {dontKnow.map((w) => (
+          <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
+        ))}
+        {hardWords.length > 0 && <h3 className="list-group">🤔 Hard ({hardWords.length})</h3>}
+        {hardWords.map((w) => (
+          <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
+        ))}
+      </div>
+    )
+  }
 
   if (session) {
     return <StudySession {...session} progress={progress} setProgress={setProgress} onExit={() => setSession(null)} />
@@ -225,6 +255,16 @@ export default function App() {
         })}
       </div>
 
+      {needsPractice.length > 0 && (
+        <>
+          <h2 className="section-heading">🔁 Needs practice</h2>
+          <button className="chapter-card" onClick={() => setShowPracticeList(true)}>
+            <span className="chapter-title">Words you found difficult</span>
+            <span className="chapter-meta">❌ {dontKnow.length} don't know · 🤔 {hardWords.length} hard — tap to see &amp; practise them</span>
+          </button>
+        </>
+      )}
+
       {bookmarked.length > 0 && (
         <>
           <h2 className="section-heading">⭐ Saved words</h2>
@@ -236,7 +276,7 @@ export default function App() {
       )}
 
       <footer className="app-footer muted">
-        Made with ❤️ for {LEARNER_NAME} · Progress is saved on this device · Works offline once installed
+        Progress is saved on this device · Works offline once installed
       </footer>
     </div>
   )
