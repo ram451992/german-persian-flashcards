@@ -122,7 +122,7 @@ export default function App() {
   const [progress, setProgress] = useState(loadProgress)
   const [session, setSession] = useState(null)
   const [query, setQuery] = useState('')
-  const [showPracticeList, setShowPracticeList] = useState(false)
+  const [listView, setListView] = useState(null) // 'practice' | 'saved' | 'hard' | 'dontknow'
   const [activity] = useState(loadActivity)
 
   const dueWords = useMemo(() => allWords.filter((w) => isDue(progress[w.id])), [progress])
@@ -151,23 +151,55 @@ export default function App() {
 
   const startChapter = (c) => setSession({ title: c.title, chapterId: c.id, queue: c.words.map((w) => wordById[w.id]) })
 
-  if (showPracticeList) {
+  if (listView) {
+    const LIST_CONFIG = {
+      practice: {
+        title: 'Needs practice',
+        intro: "Words you rated ❌ Don't know or 🤔 Hard. They also come back automatically in \"Due today\" — tomorrow for Don't know, in 2 days for Hard — but you can practise them right now:",
+        words: needsPractice,
+        groups: [
+          { label: `❌ Don't know (${dontKnow.length})`, words: dontKnow },
+          { label: `🤔 Hard (${hardWords.length})`, words: hardWords }
+        ].filter((g) => g.words.length > 0)
+      },
+      saved: {
+        title: 'Saved words',
+        intro: 'Words you starred (★) while studying.',
+        words: bookmarked,
+        groups: [{ label: null, words: bookmarked }]
+      },
+      hard: {
+        title: 'Hard words',
+        intro: 'Words you rated 🤔 Hard. They come back in "Due today" in 2 days — or practise them right now:',
+        words: hardWords,
+        groups: [{ label: null, words: hardWords }]
+      },
+      dontknow: {
+        title: "Don't know words",
+        intro: 'Words you rated ❌ Don\'t know. They come back in "Due today" tomorrow — or practise them right now:',
+        words: dontKnow,
+        groups: [{ label: null, words: dontKnow }]
+      }
+    }
+    const cfg = LIST_CONFIG[listView]
     return (
       <div className="screen">
         <div className="topbar">
-          <button className="back" onClick={() => setShowPracticeList(false)}>← Home</button>
-          <span className="session-title">Needs practice</span>
-          <span className="count">{needsPractice.length}</span>
+          <button className="back" onClick={() => setListView(null)}>← Home</button>
+          <span className="session-title">{cfg.title}</span>
+          <span className="count">{cfg.words.length}</span>
         </div>
-        <p className="muted list-intro">Words you rated ❌ Don't know or 🤔 Hard. They also come back automatically in "Due today" — tomorrow for Don't know, in 2 days for Hard — but you can practise them right now:</p>
-        <button className="primary" onClick={() => { setShowPracticeList(false); setSession({ title: 'Needs practice', queue: [...needsPractice] }) }}>Practice all {needsPractice.length} words now</button>
-        {dontKnow.length > 0 && <h3 className="list-group">❌ Don't know ({dontKnow.length})</h3>}
-        {dontKnow.map((w) => (
-          <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
-        ))}
-        {hardWords.length > 0 && <h3 className="list-group">🤔 Hard ({hardWords.length})</h3>}
-        {hardWords.map((w) => (
-          <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
+        <p className="muted list-intro">{cfg.intro}</p>
+        {cfg.words.length > 0 && (
+          <button className="primary" onClick={() => { setListView(null); setSession({ title: cfg.title, queue: [...cfg.words] }) }}>Practice all {cfg.words.length} words now</button>
+        )}
+        {cfg.groups.map((g, gi) => (
+          <div key={gi}>
+            {g.label && <h3 className="list-group">{g.label}</h3>}
+            {g.words.map((w) => (
+              <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
+            ))}
+          </div>
         ))}
       </div>
     )
@@ -202,7 +234,9 @@ export default function App() {
       <div className="stat-chips">
         <div className="chip"><strong>{learnedCount}</strong><span>of {allWords.length} learned</span></div>
         <div className="chip"><strong>{dueWords.length}</strong><span>due today</span></div>
-        <div className="chip"><strong>{bookmarked.length}</strong><span>saved ★</span></div>
+        <button className="chip chip-btn" disabled={bookmarked.length === 0} onClick={() => setListView('saved')}><strong>{bookmarked.length}</strong><span>saved ★</span></button>
+        <button className="chip chip-btn wide" disabled={hardWords.length === 0} onClick={() => setListView('hard')}><strong>{hardWords.length}</strong><span>hard 🤔</span></button>
+        <button className="chip chip-btn wide" disabled={dontKnow.length === 0} onClick={() => setListView('dontknow')}><strong>{dontKnow.length}</strong><span>don't know ❌</span></button>
       </div>
 
       {dueWords.length > 0 && (
@@ -258,7 +292,7 @@ export default function App() {
       {needsPractice.length > 0 && (
         <>
           <h2 className="section-heading">🔁 Needs practice</h2>
-          <button className="chapter-card" onClick={() => setShowPracticeList(true)}>
+          <button className="chapter-card" onClick={() => setListView('practice')}>
             <span className="chapter-title">Words you found difficult</span>
             <span className="chapter-meta">❌ {dontKnow.length} don't know · 🤔 {hardWords.length} hard — tap to see &amp; practise them</span>
           </button>
