@@ -126,3 +126,8 @@ body {
 .done-badge { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
 .chapter-topics { font-size: 13px; color: var(--muted); }
 .search-box { margin-top: 16px; }
+
+.list-intro { font-size: 14px; line-height: 1.5; }
+.list-group { margin: 20px 0 8px; font-size: 16px; }
+.word-row { display: flex; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 6px; font-size: 15px; }
+.word-row [lang="fa"] { color: var(--muted); text-align: right; }
