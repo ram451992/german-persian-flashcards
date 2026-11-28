@@ -197,7 +197,10 @@ export default function App() {
           <div key={gi}>
             {g.label && <h3 className="list-group">{g.label}</h3>}
             {g.words.map((w) => (
-              <div key={w.id} className="word-row"><span dir="ltr">{w.german}</span><span dir="rtl" lang="fa">{w.meaningFa}</span></div>
+              <button key={w.id} className="word-row" onClick={() => { const i = cfg.words.findIndex((x) => x.id === w.id); setListView(null); setSession({ title: cfg.title, queue: cfg.words.slice(i < 0 ? 0 : i) }) }}>
+                <span dir="ltr">{w.german}</span>
+                <span className="word-row-right"><span dir="rtl" lang="fa">{w.meaningFa}</span><span className="chev">›</span></span>
+              </button>
             ))}
           </div>
         ))}
