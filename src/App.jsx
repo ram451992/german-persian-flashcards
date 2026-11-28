@@ -81,6 +81,11 @@ function Flashcard({ word, entry, onRate, onToggleBookmark }) {
 function StudySession({ title, queue, chapterId, progress, setProgress, onExit }) {
   const [pos, setPos] = useState(0)
   const [done, setDone] = useState(0)
+  const rowRefs = useRef({})
+  useEffect(() => {
+    const el = rowRefs.current[queue[pos]?.id]
+    if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+  }, [pos])
   if (pos >= queue.length) {
     return (
       <div className="screen center">
@@ -111,11 +116,6 @@ function StudySession({ title, queue, chapterId, progress, setProgress, onExit }
     if (!groups.length || groups[groups.length - 1].key !== key) groups.push({ key, words: [] })
     groups[groups.length - 1].words.push(w)
   }
-  const rowRefs = useRef({})
-  useEffect(() => {
-    const el = rowRefs.current[queue[pos]?.id]
-    if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
-  }, [pos])
   const RATING_ICON = { again: '❌', hard: '🤔', know: '✅' }
   return (
     <div className="screen study-screen">
