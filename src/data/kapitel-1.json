@@ -1,0 +1,1267 @@
+{
+  "id": "kapitel-1",
+  "title": "Kapitel 1 – Wichtige Wörter",
+  "wordCount": 140,
+  "words": [
+    {
+      "id": "kapitel-1-w001",
+      "num": 1,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Absolvent, ‑en",
+      "pronunciationFa": "آب زول وِنت",
+      "meaningFa": "فارغ التحصیل (مرد)",
+      "exampleDe": "Der Absolvent sucht eine Stelle."
+    },
+    {
+      "id": "kapitel-1-w002",
+      "num": 2,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Absolventin, ‑nen",
+      "pronunciationFa": "آب زول وِن تین",
+      "meaningFa": "فارغ التحصیل (زن)",
+      "exampleDe": "Die Absolventin hat gute Noten."
+    },
+    {
+      "id": "kapitel-1-w003",
+      "num": 3,
+      "subsection": "A Berufliche Einstiege",
+      "german": "sich anpassen an (+ Akk.)",
+      "pronunciationFa": "آن پا سن آن",
+      "meaningFa": "خود را وفق دادن با",
+      "exampleDe": "Ich passe mich an die neue Arbeit an."
+    },
+    {
+      "id": "kapitel-1-w004",
+      "num": 4,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Arbeitsberater, –",
+      "pronunciationFa": "آر بایتس به را تر",
+      "meaningFa": "مشاور شغلی (مرد)",
+      "exampleDe": "Der Arbeitsberater hilft mir bei der Bewerbung."
+    },
+    {
+      "id": "kapitel-1-w005",
+      "num": 5,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Arbeitsberaterin, ‑nen",
+      "pronunciationFa": "آر بایتس به را ِت رین",
+      "meaningFa": "مشاور شغلی (زن)",
+      "exampleDe": "Die Arbeitsberaterin gibt mir einen Termin."
+    },
+    {
+      "id": "kapitel-1-w006",
+      "num": 6,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Arbeitsteilung (Sg.)",
+      "pronunciationFa": "آر بایتس تای لونگ",
+      "meaningFa": "تقسیم کار",
+      "exampleDe": "Im Team gibt es eine klare Arbeitsteilung."
+    },
+    {
+      "id": "kapitel-1-w007",
+      "num": 7,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Arbeitswelt (Sg.)",
+      "pronunciationFa": "آر بایتس ولت",
+      "meaningFa": "دنیای کار",
+      "exampleDe": "Die Arbeitswelt verändert sich schnell."
+    },
+    {
+      "id": "kapitel-1-w008",
+      "num": 8,
+      "subsection": "A Berufliche Einstiege",
+      "german": "aufgrund von (+ Dat.)",
+      "pronunciationFa": "آوف گرونت فون",
+      "meaningFa": "به دلیل، به خاطر",
+      "exampleDe": "Aufgrund von Krankheit bleibe ich zu Hause."
+    },
+    {
+      "id": "kapitel-1-w009",
+      "num": 9,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Bedeutung, ‑en",
+      "pronunciationFa": "به دوی تونگ",
+      "meaningFa": "اهمیت؛ معنی",
+      "exampleDe": "Das Wort hat zwei Bedeutungen."
+    },
+    {
+      "id": "kapitel-1-w010",
+      "num": 10,
+      "subsection": "A Berufliche Einstiege",
+      "german": "sich behaupten",
+      "pronunciationFa": "به هاوپ تن",
+      "meaningFa": "خود را اثبات کردن، جا باز کردن",
+      "exampleDe": "Sie kann sich im Team gut behaupten."
+    },
+    {
+      "id": "kapitel-1-w011",
+      "num": 11,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Berufsweg, ‑e",
+      "pronunciationFa": "به روفس وِگ",
+      "meaningFa": "مسیر شغلی",
+      "exampleDe": "Mein Berufsweg war nicht einfach."
+    },
+    {
+      "id": "kapitel-1-w012",
+      "num": 12,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Digitalisierung (Sg.)",
+      "pronunciationFa": "دی گی تا لی زی رونگ",
+      "meaningFa": "دیجیتالی سازی",
+      "exampleDe": "Die Digitalisierung verändert viele Berufe."
+    },
+    {
+      "id": "kapitel-1-w013",
+      "num": 13,
+      "subsection": "A Berufliche Einstiege",
+      "german": "sich einstellen auf (+ Akk.)",
+      "pronunciationFa": "آین اش ِت لن آوف",
+      "meaningFa": "خود را آماده کردن برای، سازگار شدن با",
+      "exampleDe": "Wir stellen uns auf neue Aufgaben ein."
+    },
+    {
+      "id": "kapitel-1-w014",
+      "num": 14,
+      "subsection": "A Berufliche Einstiege",
+      "german": "erforderlich",
+      "pronunciationFa": "اِر فُر دِر لیش",
+      "meaningFa": "الزم، ضروری",
+      "exampleDe": "Ein Führerschein ist erforderlich."
+    },
+    {
+      "id": "kapitel-1-w015",
+      "num": 15,
+      "subsection": "A Berufliche Einstiege",
+      "german": "etw. erwerben",
+      "pronunciationFa": "اِر وِر بن",
+      "meaningFa": "به دست آوردن، کسب کردن",
+      "exampleDe": "Er erwirbt neue Kenntnisse."
+    },
+    {
+      "id": "kapitel-1-w016",
+      "num": 16,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Erwerbstätige, ‑n",
+      "pronunciationFa": "اِر وِرپس ِت تی گه",
+      "meaningFa": "شاغل (مرد)",
+      "exampleDe": "Der Erwerbstätige zahlt Steuern."
+    },
+    {
+      "id": "kapitel-1-w017",
+      "num": 17,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Erwerbstätige, ‑n",
+      "pronunciationFa": "اِر وِرپس ِت تی گه",
+      "meaningFa": "شاغل (زن)",
+      "exampleDe": "Die Erwerbstätige arbeitet in Vollzeit."
+    },
+    {
+      "id": "kapitel-1-w018",
+      "num": 18,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Freiberufler, –",
+      "pronunciationFa": "فرای به روف لر",
+      "meaningFa": "فریلنسر، آزادکار (مرد)",
+      "exampleDe": "Als Freiberufler arbeite ich von zu Hause."
+    },
+    {
+      "id": "kapitel-1-w019",
+      "num": 19,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Freiberuflerin, ‑nen",
+      "pronunciationFa": "فرای به روف ِل رین",
+      "meaningFa": "فریلنسر، آزادکار (زن)",
+      "exampleDe": "Die Freiberuflerin hat viele Kunden."
+    },
+    {
+      "id": "kapitel-1-w020",
+      "num": 20,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Globalisierung (Sg.)",
+      "pronunciationFa": "گلو با لی زی رونگ",
+      "meaningFa": "جهانی سازی",
+      "exampleDe": "Die Globalisierung verbindet die Länder."
+    },
+    {
+      "id": "kapitel-1-w021",
+      "num": 21,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Herausforderung, ‑en",
+      "pronunciationFa": "هِر آوس فُر د ِرونگ",
+      "meaningFa": "چالش",
+      "exampleDe": "Der neue Job ist eine Herausforderung."
+    },
+    {
+      "id": "kapitel-1-w022",
+      "num": 22,
+      "subsection": "A Berufliche Einstiege",
+      "german": "interkulturelle Kompetenz",
+      "pronunciationFa": "این تِر کول تو ر ِ ِل کوم ِپ تِنتس",
+      "meaningFa": "توانایی ارتباط میان فرهنگ ها",
+      "exampleDe": "Interkulturelle Kompetenz ist im Team wichtig."
+    },
+    {
+      "id": "kapitel-1-w023",
+      "num": 23,
+      "subsection": "A Berufliche Einstiege",
+      "german": "der Klimawandel (Sg.)",
+      "pronunciationFa": "کلی ما وان دل",
+      "meaningFa": "تغییر اقلیم",
+      "exampleDe": "Der Klimawandel ist ein globales Problem."
+    },
+    {
+      "id": "kapitel-1-w024",
+      "num": 24,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Kompetenz, ‑en",
+      "pronunciationFa": "کوم ِپ تِنتس",
+      "meaningFa": "توانایی، شایستگی",
+      "exampleDe": "Sie hat viel Kompetenz."
+    },
+    {
+      "id": "kapitel-1-w025",
+      "num": 25,
+      "subsection": "A Berufliche Einstiege",
+      "german": "modernisieren",
+      "pronunciationFa": "مو دِر نی زی رن",
+      "meaningFa": "مدرن کردن، نوسازی کردن",
+      "exampleDe": "Die Firma modernisiert ihre Büros."
+    },
+    {
+      "id": "kapitel-1-w026",
+      "num": 26,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Neuorientierung, ‑en",
+      "pronunciationFa": "نوی ا ُری اِن تی رونگ",
+      "meaningFa": "جهت گیری دوباره (تغییر مسیر شغلی)",
+      "exampleDe": "Nach der Kündigung wünscht er sich eine Neuorientierung."
+    },
+    {
+      "id": "kapitel-1-w027",
+      "num": 27,
+      "subsection": "A Berufliche Einstiege",
+      "german": "sich niederlassen",
+      "pronunciationFa": "نی دِر ال سن",
+      "meaningFa": "مستقر شدن، (مطب یا کسب وکار) راه انداختن",
+      "exampleDe": "Sie lässt sich als Ärztin in Berlin nieder."
+    },
+    {
+      "id": "kapitel-1-w028",
+      "num": 28,
+      "subsection": "A Berufliche Einstiege",
+      "german": "ökologisch",
+      "pronunciationFa": "ا ُکو ُل گیش",
+      "meaningFa": "زیست محیطی، اکولوژیک",
+      "exampleDe": "Wir kaufen ökologische Produkte."
+    },
+    {
+      "id": "kapitel-1-w029",
+      "num": 29,
+      "subsection": "A Berufliche Einstiege",
+      "german": "das Pausengespräch, ‑e",
+      "pronunciationFa": "پاو زن ِگ شپرِش",
+      "meaningFa": "گفتگوی زمان استراحت",
+      "exampleDe": "Im Pausengespräch sprechen wir über das Wochenende."
+    },
+    {
+      "id": "kapitel-1-w030",
+      "num": 30,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Technologie, ‑n",
+      "pronunciationFa": "تِش نو لو گی",
+      "meaningFa": "فناوری",
+      "exampleDe": "Neue Technologien helfen im Beruf."
+    },
+    {
+      "id": "kapitel-1-w031",
+      "num": 31,
+      "subsection": "A Berufliche Einstiege",
+      "german": "die Unterbrechung, ‑en",
+      "pronunciationFa": "اون تِر به شونگ",
+      "meaningFa": "وقفه، قطع شدن",
+      "exampleDe": "Die Unterbrechung dauert fünf Minuten."
+    },
+    {
+      "id": "kapitel-1-w032",
+      "num": 32,
+      "subsection": "A Berufliche Einstiege",
+      "german": "das Unternehmen, –",
+      "pronunciationFa": "اون تِر ِن من",
+      "meaningFa": "شرکت، بنگاه",
+      "exampleDe": "Das Unternehmen hat 200 Mitarbeiter."
+    },
+    {
+      "id": "kapitel-1-w033",
+      "num": 33,
+      "subsection": "A Berufliche Einstiege",
+      "german": "veralten",
+      "pronunciationFa": "فِر ال تن",
+      "meaningFa": "کهنه شدن، منسوخ شدن",
+      "exampleDe": "Alte Computer veralten schnell."
+    },
+    {
+      "id": "kapitel-1-w034",
+      "num": 34,
+      "subsection": "A Berufliche Einstiege",
+      "german": "vertrauen auf (+ Akk.)",
+      "pronunciationFa": "فِر تراو ِن آوف",
+      "meaningFa": "اعتماد کردن به",
+      "exampleDe": "Ich vertraue auf mein Team."
+    },
+    {
+      "id": "kapitel-1-w035",
+      "num": 35,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "ambulant",
+      "pronunciationFa": "آم بو النت",
+      "meaningFa": "سرپایی (غیربستری)",
+      "exampleDe": "Die Pflege ist ambulant."
+    },
+    {
+      "id": "kapitel-1-w036",
+      "num": 36,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "das Berufsleben (Sg.)",
+      "pronunciationFa": "به روفس ِل بن",
+      "meaningFa": "زندگی کاری",
+      "exampleDe": "Im Berufsleben ist Pünktlichkeit wichtig."
+    },
+    {
+      "id": "kapitel-1-w037",
+      "num": 37,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "das Beschwerdemanagement (Sg.)",
+      "pronunciationFa": "به شوِرد م ِنِج منت",
+      "meaningFa": "مدیریت شکایات",
+      "exampleDe": "Das Beschwerdemanagement hilft bei Problemen."
+    },
+    {
+      "id": "kapitel-1-w038",
+      "num": 38,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Betreuungsdienst, ‑e",
+      "pronunciationFa": "به تروی ونگس دینست",
+      "meaningFa": "خدمات مراقبتی",
+      "exampleDe": "Der Betreuungsdienst kommt jeden Tag."
+    },
+    {
+      "id": "kapitel-1-w039",
+      "num": 39,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Bildungsgutschein, ‑e",
+      "pronunciationFa": "بیل دونگس گوت شاین",
+      "meaningFa": "کوپن آموزشی (برای هزینه ی دوره ها)",
+      "exampleDe": "Mit dem Bildungsgutschein bezahle ich den Kurs."
+    },
+    {
+      "id": "kapitel-1-w040",
+      "num": 40,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "bisherig",
+      "pronunciationFa": "بیس ه ِریش",
+      "meaningFa": "تاکنونی، قبلی",
+      "exampleDe": "Meine bisherige Arbeit war interessant."
+    },
+    {
+      "id": "kapitel-1-w041",
+      "num": 41,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "eingehende Post",
+      "pronunciationFa": "آین ِگ ئن دِ پُست",
+      "meaningFa": "نامه های ورودی",
+      "exampleDe": "Sie liest die eingehende Post."
+    },
+    {
+      "id": "kapitel-1-w042",
+      "num": 42,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Fachkraft, \"-e",
+      "pronunciationFa": "فاخ کرافت",
+      "meaningFa": "نیروی متخصص",
+      "exampleDe": "Die Firma sucht eine Fachkraft."
+    },
+    {
+      "id": "kapitel-1-w043",
+      "num": 43,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Fördermöglichkeit, ‑en",
+      "pronunciationFa": "فُر دِر ُمگ لیش کایت",
+      "meaningFa": "امکان حمایت و تأمین مالی",
+      "exampleDe": "Es gibt viele Fördermöglichkeiten."
+    },
+    {
+      "id": "kapitel-1-w044",
+      "num": 44,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "geeignet für (+ Akk.)",
+      "pronunciationFa": "ِگ آیگ نت فور",
+      "meaningFa": "مناسب برای",
+      "exampleDe": "Sie ist für die Stelle geeignet."
+    },
+    {
+      "id": "kapitel-1-w045",
+      "num": 45,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Haushaltsführung, ‑en",
+      "pronunciationFa": "هاوس هال تس فی رونگ",
+      "meaningFa": "مدیریت امور خانه",
+      "exampleDe": "Sie hilft bei der Haushaltsführung."
+    },
+    {
+      "id": "kapitel-1-w046",
+      "num": 46,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Hilfskraft, \"-e",
+      "pronunciationFa": "هیلفس کرافت",
+      "meaningFa": "نیروی کمکی",
+      "exampleDe": "Ich arbeite als Hilfskraft im Lager."
+    },
+    {
+      "id": "kapitel-1-w047",
+      "num": 47,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Kenntnis, ‑se",
+      "pronunciationFa": "کِنت نیس",
+      "meaningFa": "دانش، آگاهی",
+      "exampleDe": "Er hat gute Kenntnisse in Excel."
+    },
+    {
+      "id": "kapitel-1-w048",
+      "num": 48,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "Kenntnisse erwerben",
+      "pronunciationFa": "کِنت نی سه اِر وِر بن",
+      "meaningFa": "دانش کسب کردن",
+      "exampleDe": "Im Kurs erwerbe ich neue Kenntnisse."
+    },
+    {
+      "id": "kapitel-1-w049",
+      "num": 49,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Lagerliste, ‑n",
+      "pronunciationFa": "ال گر لیس ته",
+      "meaningFa": "فهرست انبار",
+      "exampleDe": "Prüfe bitte die Lagerliste."
+    },
+    {
+      "id": "kapitel-1-w050",
+      "num": 50,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Lagerlogistiker, –",
+      "pronunciationFa": "ال گر لو گیس تی کر",
+      "meaningFa": "کارشناس لجستیک انبار (مرد)",
+      "exampleDe": "Der Lagerlogistiker packt die Pakete."
+    },
+    {
+      "id": "kapitel-1-w051",
+      "num": 51,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Lagerlogistikerin, ‑nen",
+      "pronunciationFa": "ال گر لو گیس تی ِک رین",
+      "meaningFa": "کارشناس لجستیک انبار (زن)",
+      "exampleDe": "Die Lagerlogistikerin zählt die Waren."
+    },
+    {
+      "id": "kapitel-1-w052",
+      "num": 52,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Lehrplan, \"-e",
+      "pronunciationFa": "لِر پالن",
+      "meaningFa": "برنامه ی درسی",
+      "exampleDe": "Der Lehrplan hat viele Themen."
+    },
+    {
+      "id": "kapitel-1-w053",
+      "num": 53,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Pflegedienst, ‑e",
+      "pronunciationFa": "پف ِل ِگ دینست",
+      "meaningFa": "خدمات پرستاری (در منزل)",
+      "exampleDe": "Der Pflegedienst besucht meine Oma."
+    },
+    {
+      "id": "kapitel-1-w054",
+      "num": 54,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Pflegeeinrichtung, ‑en",
+      "pronunciationFa": "پف ِل ِگ آین ریش تونگ",
+      "meaningFa": "مرکز مراقبت",
+      "exampleDe": "Sie arbeitet in einer Pflegeeinrichtung."
+    },
+    {
+      "id": "kapitel-1-w055",
+      "num": 55,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Pflegekraft, \"-e",
+      "pronunciationFa": "پف ِل ِگ کرافت",
+      "meaningFa": "نیروی پرستاری",
+      "exampleDe": "Die Pflegekraft hilft dem Patienten."
+    },
+    {
+      "id": "kapitel-1-w056",
+      "num": 56,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "das Pflegezertifikat, ‑e",
+      "pronunciationFa": "پف ِل ِگ ت ِسر تی فی کات",
+      "meaningFa": "گواهی پرستاری",
+      "exampleDe": "Er macht ein Pflegezertifikat."
+    },
+    {
+      "id": "kapitel-1-w057",
+      "num": 57,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "das Präsenzseminar, ‑e",
+      "pronunciationFa": "پر ِزِنتس ز ِمی نار",
+      "meaningFa": "سمینار حضوری",
+      "exampleDe": "Das Präsenzseminar findet im Raum 5 statt."
+    },
+    {
+      "id": "kapitel-1-w058",
+      "num": 58,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "der Produktionshelfer, –",
+      "pronunciationFa": "پرو دوک تسیونس هل فر",
+      "meaningFa": "کارگر ساده ی تولید (مرد)",
+      "exampleDe": "Er arbeitet als Produktionshelfer."
+    },
+    {
+      "id": "kapitel-1-w059",
+      "num": 59,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Produktionshelferin, ‑nen",
+      "pronunciationFa": "پرو دوک تسیونس هل ِف رین",
+      "meaningFa": "کارگر ساده ی تولید (زن)",
+      "exampleDe": "Sie arbeitet als Produktionshelferin."
+    },
+    {
+      "id": "kapitel-1-w060",
+      "num": 60,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "sich qualifizieren",
+      "pronunciationFa": "کوا لی فی تسی رن",
+      "meaningFa": "صالحیت یا مدرک کسب کردن",
+      "exampleDe": "Ich qualifiziere mich durch einen Kurs."
+    },
+    {
+      "id": "kapitel-1-w061",
+      "num": 61,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "die Sachkenntnis, ‑se",
+      "pronunciationFa": "زاخ کِنت نیس",
+      "meaningFa": "تخصص، آگاهی تخصصی",
+      "exampleDe": "Er hat große Sachkenntnis."
+    },
+    {
+      "id": "kapitel-1-w062",
+      "num": 62,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "etw. vermitteln",
+      "pronunciationFa": "فِر می تِلن",
+      "meaningFa": "منتقل کردن؛ (کار) معرفی کردن",
+      "exampleDe": "Die Lehrerin vermittelt Wissen."
+    },
+    {
+      "id": "kapitel-1-w063",
+      "num": 63,
+      "subsection": "B Bei der Berufsberatung",
+      "german": "zur Verfügung stehen",
+      "pronunciationFa": "تسور فِر فی گونگ اشته ئن",
+      "meaningFa": "در دسترس بودن",
+      "exampleDe": "Ich stehe Ihnen gern zur Verfügung."
+    },
+    {
+      "id": "kapitel-1-w064",
+      "num": 64,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Abfallvermeidung (Sg.)",
+      "pronunciationFa": "آپ فال فِر مای دونگ",
+      "meaningFa": "پیشگیری از تولید زباله",
+      "exampleDe": "Abfallvermeidung schützt die Umwelt."
+    },
+    {
+      "id": "kapitel-1-w065",
+      "num": 65,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Anschluss, \"-e",
+      "pronunciationFa": "آن شلوس",
+      "meaningFa": "اتصال؛ ارتباط",
+      "exampleDe": "Ich habe keinen Anschluss an das Internet."
+    },
+    {
+      "id": "kapitel-1-w066",
+      "num": 66,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Bereich, ‑e",
+      "pronunciationFa": "به رایش",
+      "meaningFa": "بخش، حوزه",
+      "exampleDe": "In welchem Bereich arbeitest du?"
+    },
+    {
+      "id": "kapitel-1-w067",
+      "num": 67,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Betriebsbesichtigung, ‑en",
+      "pronunciationFa": "به تریبس به زیش تی گونگ",
+      "meaningFa": "بازدید از شرکت یا کارخانه",
+      "exampleDe": "Wir machen eine Betriebsbesichtigung."
+    },
+    {
+      "id": "kapitel-1-w068",
+      "num": 68,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Betriebsgelände (Sg.)",
+      "pronunciationFa": "به تریبس ِگ لِن ده",
+      "meaningFa": "محوطه ی شرکت",
+      "exampleDe": "Das Betriebsgelände ist sehr groß."
+    },
+    {
+      "id": "kapitel-1-w069",
+      "num": 69,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "etw. einführen",
+      "pronunciationFa": "آین فی رن",
+      "meaningFa": "معرفی کردن، راه اندازی کردن",
+      "exampleDe": "Die Firma führt ein neues System ein."
+    },
+    {
+      "id": "kapitel-1-w070",
+      "num": 70,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Energieeinsparung, ‑en",
+      "pronunciationFa": "ا ِنِر گی آین شپا رونگ",
+      "meaningFa": "صرفه جویی در انرژی",
+      "exampleDe": "Energieeinsparung spart Geld."
+    },
+    {
+      "id": "kapitel-1-w071",
+      "num": 71,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Entscheidungsspielraum, \"- e",
+      "pronunciationFa": "اِنت شای دونگس شپیل رائوم",
+      "meaningFa": "حدود اختیار تصمیم گیری",
+      "exampleDe": "Ich habe viel Entscheidungsspielraum."
+    },
+    {
+      "id": "kapitel-1-w072",
+      "num": 72,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "etw. eröffnen",
+      "pronunciationFa": "اِر اُف نن",
+      "meaningFa": "افتتاح کردن",
+      "exampleDe": "Sie eröffnet ein Café."
+    },
+    {
+      "id": "kapitel-1-w073",
+      "num": 73,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Eröffnung, ‑en",
+      "pronunciationFa": "اِر اُف نونگ",
+      "meaningFa": "افتتاحیه",
+      "exampleDe": "Die Eröffnung ist am Montag."
+    },
+    {
+      "id": "kapitel-1-w074",
+      "num": 74,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Erschließung (Sg.) (z. B. neuer Märkte)",
+      "pronunciationFa": "اِر شلی سونگ",
+      "meaningFa": "گشودن، دسترسی یافتن (مثالً به بازارهای جدید)",
+      "exampleDe": "Die Erschließung neuer Märkte dauert lange."
+    },
+    {
+      "id": "kapitel-1-w075",
+      "num": 75,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "etw. erweitern",
+      "pronunciationFa": "اِر وای تِرن",
+      "meaningFa": "گسترش دادن",
+      "exampleDe": "Wir erweitern das Lager."
+    },
+    {
+      "id": "kapitel-1-w076",
+      "num": 76,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Fertigstellung (Sg.)",
+      "pronunciationFa": "فِر تیش اش ِت لونگ",
+      "meaningFa": "اتمام، تکمیل",
+      "exampleDe": "Die Fertigstellung ist im Mai."
+    },
+    {
+      "id": "kapitel-1-w077",
+      "num": 77,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Filiale, ‑n",
+      "pronunciationFa": "فی لی ا له",
+      "meaningFa": "شعبه",
+      "exampleDe": "Die Bank hat eine Filiale in der Stadt."
+    },
+    {
+      "id": "kapitel-1-w078",
+      "num": 78,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "eine flache Hierarchie",
+      "pronunciationFa": "آی نه فال خه ه ِی را ر شی",
+      "meaningFa": "ساختار سازمانی تخت (با سلسله مراتب کم)",
+      "exampleDe": "Wir haben eine flache Hierarchie."
+    },
+    {
+      "id": "kapitel-1-w079",
+      "num": 79,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Geschäftsjahr, ‑e",
+      "pronunciationFa": "ِگ شفتس یار",
+      "meaningFa": "سال مالی",
+      "exampleDe": "Das Geschäftsjahr endet im Dezember."
+    },
+    {
+      "id": "kapitel-1-w080",
+      "num": 80,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Gründungsdatum, ‑daten",
+      "pronunciationFa": "گرون دونگس دا توم",
+      "meaningFa": "تاریخ تأسیس",
+      "exampleDe": "Das Gründungsdatum der Firma ist 1990."
+    },
+    {
+      "id": "kapitel-1-w081",
+      "num": 81,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Hierarchie, ‑n",
+      "pronunciationFa": "ه ِی را ر شی",
+      "meaningFa": "سلسله مراتب",
+      "exampleDe": "In der Firma gibt es eine klare Hierarchie."
+    },
+    {
+      "id": "kapitel-1-w082",
+      "num": 82,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "im Anschluss an (+ Akk.)",
+      "pronunciationFa": "ایم آن شلوس آن",
+      "meaningFa": "پس از، در ادامه ی",
+      "exampleDe": "Im Anschluss an die Besichtigung essen wir."
+    },
+    {
+      "id": "kapitel-1-w083",
+      "num": 83,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Mitspracherecht, ‑e",
+      "pronunciationFa": "میت شپرا خ رشت ِ",
+      "meaningFa": "حق اظهارنظر و مشارکت در تصمیم ها",
+      "exampleDe": "Die Mitarbeiter haben ein Mitspracherecht."
+    },
+    {
+      "id": "kapitel-1-w084",
+      "num": 84,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "nachhaltig",
+      "pronunciationFa": "ناخ هال تیش",
+      "meaningFa": "پایدار (سازگار با محیط زیست)",
+      "exampleDe": "Die Firma arbeitet nachhaltig."
+    },
+    {
+      "id": "kapitel-1-w085",
+      "num": 85,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "etw. präsentieren",
+      "pronunciationFa": "پر ِزِن تی رن",
+      "meaningFa": "ارائه دادن",
+      "exampleDe": "Ich präsentiere das Projekt."
+    },
+    {
+      "id": "kapitel-1-w086",
+      "num": 86,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Pressesprecher, –",
+      "pronunciationFa": "پر ِسه شپر ِشر",
+      "meaningFa": "سخنگوی مطبوعاتی (مرد)",
+      "exampleDe": "Der Pressesprecher gibt ein Interview."
+    },
+    {
+      "id": "kapitel-1-w087",
+      "num": 87,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Pressesprecherin, ‑nen",
+      "pronunciationFa": "پر ِسه شپر ِ ِش رین",
+      "meaningFa": "سخنگوی مطبوعاتی (زن)",
+      "exampleDe": "Die Pressesprecherin informiert die Presse."
+    },
+    {
+      "id": "kapitel-1-w088",
+      "num": 88,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "Produkte einführen",
+      "pronunciationFa": "پرو دوک ته آین فی رن",
+      "meaningFa": "محصوالت را وارد بازار کردن",
+      "exampleDe": "Die Firma führt neue Produkte ein."
+    },
+    {
+      "id": "kapitel-1-w089",
+      "num": 89,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Produktionsstätte, ‑n",
+      "pronunciationFa": "پرو دوک تسیونس اش ِت ته",
+      "meaningFa": "محل تولید",
+      "exampleDe": "Die Produktionsstätte liegt am Stadtrand."
+    },
+    {
+      "id": "kapitel-1-w090",
+      "num": 90,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Rundgang, \"-e",
+      "pronunciationFa": "رونت گانگ",
+      "meaningFa": "گشت، بازدید پیاده",
+      "exampleDe": "Wir machen einen Rundgang durch die Firma."
+    },
+    {
+      "id": "kapitel-1-w091",
+      "num": 91,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Sortiment, ‑e",
+      "pronunciationFa": "ُزر تی منت",
+      "meaningFa": "تنوع کاالهای موجود",
+      "exampleDe": "Der Laden hat ein großes Sortiment."
+    },
+    {
+      "id": "kapitel-1-w092",
+      "num": 92,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Standort, ‑e",
+      "pronunciationFa": "اشتانت اُرت",
+      "meaningFa": "مکان، موقعیت (شرکت)",
+      "exampleDe": "Der Standort der Firma ist Berlin."
+    },
+    {
+      "id": "kapitel-1-w093",
+      "num": 93,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Terminbestätigung, ‑en",
+      "pronunciationFa": "تِر مین به ش ِت تی گونگ",
+      "meaningFa": "تأیید قرار مالقات",
+      "exampleDe": "Ich habe die Terminbestätigung per E-Mail bekommen."
+    },
+    {
+      "id": "kapitel-1-w094",
+      "num": 94,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "etw. übernehmen",
+      "pronunciationFa": "او بهر ِن من",
+      "meaningFa": "بر عهده گرفتن، تحویل گرفتن",
+      "exampleDe": "Sie übernimmt die Leitung."
+    },
+    {
+      "id": "kapitel-1-w095",
+      "num": 95,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "der Umsatz, \"-e",
+      "pronunciationFa": "اوم زاتس",
+      "meaningFa": "گردش مالی، میزان فروش",
+      "exampleDe": "Der Umsatz steigt jedes Jahr."
+    },
+    {
+      "id": "kapitel-1-w096",
+      "num": 96,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Unternehmensgeschichte, ‑n",
+      "pronunciationFa": "اون تِر ِن منس ِگ شیش ته",
+      "meaningFa": "تاریخچه ی شرکت",
+      "exampleDe": "Die Unternehmensgeschichte ist interessant."
+    },
+    {
+      "id": "kapitel-1-w097",
+      "num": 97,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "die Verkaufsfläche, ‑n",
+      "pronunciationFa": "فِر کاوفس فله شه",
+      "meaningFa": "سطح فروش (فضای فروشگاه)",
+      "exampleDe": "Die Verkaufsfläche ist 500 Quadratmeter groß."
+    },
+    {
+      "id": "kapitel-1-w098",
+      "num": 98,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Verkaufsgespräch, ‑e",
+      "pronunciationFa": "فِر کاوفس ِگ شپرِش",
+      "meaningFa": "گفتگوی فروش",
+      "exampleDe": "Im Verkaufsgespräch bin ich freundlich."
+    },
+    {
+      "id": "kapitel-1-w099",
+      "num": 99,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Zentrallager, –",
+      "pronunciationFa": "ت ِسن ترال ال گر",
+      "meaningFa": "انبار مرکزی",
+      "exampleDe": "Das Zentrallager liefert an alle Filialen."
+    },
+    {
+      "id": "kapitel-1-w100",
+      "num": 100,
+      "subsection": "C Eine Unternehmensbesichtigung",
+      "german": "das Zweigwerk, ‑e",
+      "pronunciationFa": "تسوایگ وِرک",
+      "meaningFa": "کارخانه ی شعبه",
+      "exampleDe": "Das Zweigwerk produziert Autoteile."
+    },
+    {
+      "id": "kapitel-1-w101",
+      "num": 101,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "etw. anordnen",
+      "pronunciationFa": "آن اُرد نن",
+      "meaningFa": "دستور دادن؛ مرتب چیدن",
+      "exampleDe": "Der Chef ordnet eine Pause an."
+    },
+    {
+      "id": "kapitel-1-w102",
+      "num": 102,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "das Controlling (Sg.)",
+      "pronunciationFa": "کون تِ ُر لینگ",
+      "meaningFa": "کنترل مالی و پایش عملکرد",
+      "exampleDe": "Das Controlling prüft die Kosten."
+    },
+    {
+      "id": "kapitel-1-w103",
+      "num": 103,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Finanzabteilung, ‑en",
+      "pronunciationFa": "فی نانس آپ تای لونگ",
+      "meaningFa": "بخش مالی",
+      "exampleDe": "Die Finanzabteilung zahlt die Gehälter."
+    },
+    {
+      "id": "kapitel-1-w104",
+      "num": 104,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Fläche, ‑n",
+      "pronunciationFa": "فله شه",
+      "meaningFa": "سطح، مساحت",
+      "exampleDe": "Die Fläche des Büros ist 80 Quadratmeter."
+    },
+    {
+      "id": "kapitel-1-w105",
+      "num": 105,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Forschung & Entwicklung (Sg.)",
+      "pronunciationFa": "فُر شونگ اوند اِنت ویک لونگ",
+      "meaningFa": "تحقیق و توسعه",
+      "exampleDe": "In der Forschung und Entwicklung entstehen neue Produkte."
+    },
+    {
+      "id": "kapitel-1-w106",
+      "num": 106,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Geschäftsleitung, ‑en",
+      "pronunciationFa": "ِگ شفتس الی تونگ",
+      "meaningFa": "مدیریت (هیئت مدیره)",
+      "exampleDe": "Die Geschäftsleitung trifft die Entscheidung."
+    },
+    {
+      "id": "kapitel-1-w107",
+      "num": 107,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "der Hauptbereich, ‑e",
+      "pronunciationFa": "هاوپت به رایش",
+      "meaningFa": "بخش اصلی",
+      "exampleDe": "Verkauf ist ein Hauptbereich der Firma."
+    },
+    {
+      "id": "kapitel-1-w108",
+      "num": 108,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Haustechnik (Sg.)",
+      "pronunciationFa": "هاوس تِش نیک",
+      "meaningFa": "تأسیسات و فنی ساختمان",
+      "exampleDe": "Die Haustechnik repariert die Heizung."
+    },
+    {
+      "id": "kapitel-1-w109",
+      "num": 109,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Herstellung (Sg.)",
+      "pronunciationFa": "هِر اش ِت لونگ",
+      "meaningFa": "تولید، ساخت",
+      "exampleDe": "Die Herstellung dauert drei Tage."
+    },
+    {
+      "id": "kapitel-1-w110",
+      "num": 110,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Hierarchieebene, ‑n",
+      "pronunciationFa": "ه ِی را ر شی ا ِبه نه",
+      "meaningFa": "سطح سلسله مراتبی",
+      "exampleDe": "Es gibt drei Hierarchieebenen."
+    },
+    {
+      "id": "kapitel-1-w111",
+      "num": 111,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "das Lager, –",
+      "pronunciationFa": "ال گر",
+      "meaningFa": "انبار",
+      "exampleDe": "Die Ware liegt im Lager."
+    },
+    {
+      "id": "kapitel-1-w112",
+      "num": 112,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "etw. leiten",
+      "pronunciationFa": "الی تن",
+      "meaningFa": "مدیریت کردن، رهبری کردن",
+      "exampleDe": "Sie leitet die Abteilung."
+    },
+    {
+      "id": "kapitel-1-w113",
+      "num": 113,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "das Marketing (Sg.)",
+      "pronunciationFa": "مار ِک تینگ",
+      "meaningFa": "بازاریابی",
+      "exampleDe": "Das Marketing macht Werbung."
+    },
+    {
+      "id": "kapitel-1-w114",
+      "num": 114,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Marktuntersuchung, ‑en",
+      "pronunciationFa": "مارکت اون تِر زو خونگ",
+      "meaningFa": "پژوهش بازار",
+      "exampleDe": "Die Marktuntersuchung zeigt: Kunden wollen Qualität."
+    },
+    {
+      "id": "kapitel-1-w115",
+      "num": 115,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Mitarbeiterzahl, ‑en",
+      "pronunciationFa": "میت آر بای تر تسال",
+      "meaningFa": "تعداد کارکنان",
+      "exampleDe": "Die Mitarbeiterzahl steigt."
+    },
+    {
+      "id": "kapitel-1-w116",
+      "num": 116,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Öffentlichkeitsarbeit (Sg.)",
+      "pronunciationFa": "ا ُفِن تلیش کایتس آر بایت",
+      "meaningFa": "روابط عمومی",
+      "exampleDe": "Die Öffentlichkeitsarbeit schreibt Pressetexte."
+    },
+    {
+      "id": "kapitel-1-w117",
+      "num": 117,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "das Organigramm, ‑e",
+      "pronunciationFa": "اُر گا نی گرام",
+      "meaningFa": "نمودار سازمانی",
+      "exampleDe": "Das Organigramm zeigt die Struktur der Firma."
+    },
+    {
+      "id": "kapitel-1-w118",
+      "num": 118,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "das Produktionsverfahren, –",
+      "pronunciationFa": "پرو دوک تسیونس فِر فا رن",
+      "meaningFa": "روش تولید",
+      "exampleDe": "Das Produktionsverfahren ist neu."
+    },
+    {
+      "id": "kapitel-1-w119",
+      "num": 119,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Qualitätssicherung (Sg.)",
+      "pronunciationFa": "کوا لی تِتس زی ِش رونگ",
+      "meaningFa": "تضمین کیفیت",
+      "exampleDe": "Die Qualitätssicherung prüft jedes Produkt."
+    },
+    {
+      "id": "kapitel-1-w120",
+      "num": 120,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Rechtsabteilung, ‑en",
+      "pronunciationFa": "رِشتس آپ تای لونگ",
+      "meaningFa": "بخش حقوقی",
+      "exampleDe": "Die Rechtsabteilung prüft den Vertrag."
+    },
+    {
+      "id": "kapitel-1-w121",
+      "num": 121,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Spitze, ‑n",
+      "pronunciationFa": "اشپی تسه",
+      "meaningFa": "رأس، نوک؛ مدیریت ارشد",
+      "exampleDe": "Die Spitze der Firma trifft sich heute."
+    },
+    {
+      "id": "kapitel-1-w122",
+      "num": 122,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "an der Spitze von (+ Dat.)",
+      "pronunciationFa": "آن دِر اشپی تسه فون",
+      "meaningFa": "در رأس، در صدر",
+      "exampleDe": "An der Spitze von unserer Firma steht eine Frau."
+    },
+    {
+      "id": "kapitel-1-w123",
+      "num": 123,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "untergeordnet",
+      "pronunciationFa": "اون تِر ِگ اُرد نِت",
+      "meaningFa": "زیردست، تابع",
+      "exampleDe": "Die Abteilung ist dem Chef untergeordnet."
+    },
+    {
+      "id": "kapitel-1-w124",
+      "num": 124,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "untergliedert",
+      "pronunciationFa": "اون تِر گلی دِرت",
+      "meaningFa": "تقسیم شده به زیربخش ها",
+      "exampleDe": "Die Firma ist in drei Bereiche untergliedert."
+    },
+    {
+      "id": "kapitel-1-w125",
+      "num": 125,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "unterteilt",
+      "pronunciationFa": "اون تِر تایلت",
+      "meaningFa": "تقسیم شده",
+      "exampleDe": "Das Lager ist in Zonen unterteilt."
+    },
+    {
+      "id": "kapitel-1-w126",
+      "num": 126,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Verkaufsförderung (Sg.)",
+      "pronunciationFa": "فِر کاوفس فُر د ِرونگ",
+      "meaningFa": "ترویج فروش",
+      "exampleDe": "Die Verkaufsförderung plant Rabatte."
+    },
+    {
+      "id": "kapitel-1-w127",
+      "num": 127,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "der Vertrieb (Sg.)",
+      "pronunciationFa": "فِر تریپ",
+      "meaningFa": "بخش فروش و توزیع",
+      "exampleDe": "Ich arbeite im Vertrieb."
+    },
+    {
+      "id": "kapitel-1-w128",
+      "num": 128,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Verwaltung, ‑en",
+      "pronunciationFa": "فِر وال تونگ",
+      "meaningFa": "اداره، بخش اداری",
+      "exampleDe": "Die Verwaltung ist im ersten Stock."
+    },
+    {
+      "id": "kapitel-1-w129",
+      "num": 129,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "etw. zuordnen zu (+ Dat.)",
+      "pronunciationFa": "تسو اُرد نن تسو",
+      "meaningFa": "نسبت دادن، مربوط کردن به",
+      "exampleDe": "Man ordnet die Aufgabe dem Team zu."
+    },
+    {
+      "id": "kapitel-1-w130",
+      "num": 130,
+      "subsection": "D Die Organisation eines Unternehmens",
+      "german": "die Zuständigkeit, ‑en",
+      "pronunciationFa": "تسو اشتن دیش کایت",
+      "meaningFa": "صالحیت، مسئولیت رسیدگی",
+      "exampleDe": "Das ist nicht meine Zuständigkeit."
+    },
+    {
+      "id": "kapitel-1-w131",
+      "num": 131,
+      "subsection": "E Du oder Sie?",
+      "german": "die Anrede, ‑n",
+      "pronunciationFa": "آن ر ِده",
+      "meaningFa": "عنوان خطاب (آقا/خانم؛ تو/شما)",
+      "exampleDe": "Die Anrede im Brief ist „Sehr geehrte Frau Müller“."
+    },
+    {
+      "id": "kapitel-1-w132",
+      "num": 132,
+      "subsection": "E Du oder Sie?",
+      "german": "distanzlos",
+      "pronunciationFa": "دیس تانتس لوس",
+      "meaningFa": "بی تکلف، بدون فاصله",
+      "exampleDe": "Er ist sehr distanzlos zu seinem Chef."
+    },
+    {
+      "id": "kapitel-1-w133",
+      "num": 133,
+      "subsection": "E Du oder Sie?",
+      "german": "das Du (Sg.)",
+      "pronunciationFa": "داس دو",
+      "meaningFa": "«تو» (خطاب صمیمی)",
+      "exampleDe": "Im Team benutzen wir das Du."
+    },
+    {
+      "id": "kapitel-1-w134",
+      "num": 134,
+      "subsection": "E Du oder Sie?",
+      "german": "sich duzen",
+      "pronunciationFa": "دو تسن",
+      "meaningFa": "همدیگر را «تو» خطاب کردن",
+      "exampleDe": "Wir duzen uns im Team."
+    },
+    {
+      "id": "kapitel-1-w135",
+      "num": 135,
+      "subsection": "E Du oder Sie?",
+      "german": "der Kompromiss, ‑e",
+      "pronunciationFa": "کوم پرو میس",
+      "meaningFa": "مصالحه، سازش",
+      "exampleDe": "Ein Kompromiss ist oft nötig."
+    },
+    {
+      "id": "kapitel-1-w136",
+      "num": 136,
+      "subsection": "E Du oder Sie?",
+      "german": "einen Kompromiss finden",
+      "pronunciationFa": "آی نن کوم پرو میس فین دن",
+      "meaningFa": "به سازش رسیدن",
+      "exampleDe": "Wir finden einen Kompromiss."
+    },
+    {
+      "id": "kapitel-1-w137",
+      "num": 137,
+      "subsection": "E Du oder Sie?",
+      "german": "etw./jdn. respektieren",
+      "pronunciationFa": "رِس پِک تی رن",
+      "meaningFa": "احترام گذاشتن",
+      "exampleDe": "Wir respektieren unsere Kollegen."
+    },
+    {
+      "id": "kapitel-1-w138",
+      "num": 138,
+      "subsection": "E Du oder Sie?",
+      "german": "das Sie (Sg.)",
+      "pronunciationFa": "داس زی",
+      "meaningFa": "«شما» (خطاب رسمی)",
+      "exampleDe": "Mit dem Chef benutze ich das Sie."
+    },
+    {
+      "id": "kapitel-1-w139",
+      "num": 139,
+      "subsection": "E Du oder Sie?",
+      "german": "sich siezen",
+      "pronunciationFa": "زی تسن",
+      "meaningFa": "همدیگر را «شما» خطاب کردن",
+      "exampleDe": "Wir siezen uns."
+    },
+    {
+      "id": "kapitel-1-w140",
+      "num": 140,
+      "subsection": "E Du oder Sie?",
+      "german": "jdm. das Du anbieten",
+      "pronunciationFa": "یِمان دِم داس دو آن بی تن",
+      "meaningFa": "پیشنهاد «تو» گفتن دادن",
+      "exampleDe": "Mein Chef bietet mir das Du an."
+    }
+  ]
+}
