@@ -115,8 +115,12 @@ body {
 .today-label { font-weight: 600; }
 .today-value { font-weight: 700; color: var(--teal-dark); }
 .mini-bar.big { height: 10px; margin-top: 10px; }
-.stat-chips { display: flex; gap: 8px; margin-bottom: 4px; }
-.chip { flex: 1; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; display: flex; flex-direction: column; }
+.stat-chips { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-bottom: 4px; }
+.chip { grid-column: span 2; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; display: flex; flex-direction: column; font-family: inherit; }
+.chip.wide { grid-column: span 3; }
+.chip-btn { cursor: pointer; }
+.chip-btn:active { background: #f0fdfa; }
+.chip-btn:disabled { cursor: default; opacity: .55; }
 .chip strong { font-size: 20px; color: var(--teal-dark); }
 .chip span { font-size: 12px; color: var(--muted); }
 .continue-card { display: flex; align-items: center; gap: 10px; width: 100%; margin: 12px 0 0; padding: 15px 16px; background: #f0fdfa; border: 1px solid #5eead4; border-radius: 14px; cursor: pointer; text-align: left; font-size: 15px; color: var(--text); justify-content: space-between; }
