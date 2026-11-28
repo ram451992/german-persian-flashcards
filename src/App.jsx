@@ -1,6 +1,23 @@
 import { useMemo, useState } from 'react'
 import { chapters, allWords, wordById } from './data/index.js'
-import { loadProgress, saveProgress, rate, isDue } from './lib/progress.js'
+import {
+  loadProgress, saveProgress, rate, isDue,
+  loadActivity, recordReview, streakDays, todayStr,
+  getLastChapter, setLastChapter
+} from './lib/progress.js'
+
+const DAILY_GOAL = 15
+const LEARNER_NAME = 'Zohreh'
+
+const ENCOURAGEMENTS = [
+  { en: 'Small steps every day — you are doing great!', fa: 'آفرین! قدم‌به‌قدم داری جلو می‌روی' },
+  { en: 'Every word you learn is a door opening in Germany.', fa: 'هر کلمه‌ای که یاد می‌گیری، یک در تازه است' },
+  { en: 'Consistency beats intensity. A few minutes count!', fa: 'حتی چند دقیقه در روز هم خیلی ارزش دارد' },
+  { en: 'Mistakes are proof that you are trying. Keep going!', fa: 'اشتباه کردن یعنی داری تلاش می‌کنی، ادامه بده' },
+  { en: 'Your German is growing, one card at a time.', fa: 'زبانت هر روز قوی‌تر می‌شود' },
+  { en: 'Future you says thank you for today\'s effort.', fa: 'خودِ آینده‌ات از تلاش امروزت ممنون است' },
+  { en: 'Learn a little, use it a lot!', fa: 'کم یاد بگیر، زیاد استفاده کن' }
+]
 
 function speak(text) {
   try {
@@ -12,7 +29,6 @@ function speak(text) {
   } catch { /* TTS not available */ }
 }
 
-// Strip plural/article helpers for a cleaner example highlight match
 function Example({ word }) {
   const sentence = word.exampleDe
   const core = word.german.replace(/^(der|die|das|sich|jdm\.|etw\.)\s+/i, '').split(/[\s,(]/)[0]
@@ -62,14 +78,14 @@ function Flashcard({ word, entry, onRate, onToggleBookmark }) {
   )
 }
 
-function StudySession({ title, queue, progress, setProgress, onExit }) {
+function StudySession({ title, queue, chapterId, progress, setProgress, onExit }) {
   const [pos, setPos] = useState(0)
   const [done, setDone] = useState(0)
   if (pos >= queue.length) {
     return (
       <div className="screen center">
         <h2>🎉 Session complete</h2>
-        <p>You reviewed {done} word{done === 1 ? '' : 's'}.</p>
+        <p>You reviewed {done} word{done === 1 ? '' : 's'}. Well done, {LEARNER_NAME}!</p>
         <p className="muted">Words you rated will come back on their review date — tomorrow, in 2 days, or later.</p>
         <button className="primary" onClick={onExit}>Back to home</button>
       </div>
@@ -79,6 +95,8 @@ function StudySession({ title, queue, progress, setProgress, onExit }) {
   const handleRate = (rating) => {
     const next = { ...progress, [word.id]: rate(progress[word.id], rating) }
     setProgress(next); saveProgress(next)
+    recordReview()
+    if (chapterId) setLastChapter(chapterId)
     setDone(done + 1); setPos(pos + 1)
   }
   const toggleBookmark = () => {
@@ -102,12 +120,18 @@ function StudySession({ title, queue, progress, setProgress, onExit }) {
 
 export default function App() {
   const [progress, setProgress] = useState(loadProgress)
-  const [session, setSession] = useState(null) // { title, queue }
+  const [session, setSession] = useState(null)
   const [query, setQuery] = useState('')
+  const [activity] = useState(loadActivity)
 
   const dueWords = useMemo(() => allWords.filter((w) => isDue(progress[w.id])), [progress])
   const bookmarked = useMemo(() => allWords.filter((w) => progress[w.id]?.bookmarked), [progress])
   const learnedCount = useMemo(() => allWords.filter((w) => progress[w.id]?.seen).length, [progress])
+  const todayCount = activity[todayStr()] || 0
+  const streak = streakDays(activity)
+  const encouragement = ENCOURAGEMENTS[Math.floor(Date.now() / 86400000) % ENCOURAGEMENTS.length]
+  const todayLabel = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })
+  const lastChapter = chapters.find((c) => c.id === getLastChapter())
 
   const searchResults = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -117,22 +141,51 @@ export default function App() {
     ).slice(0, 30)
   }, [query])
 
+  const startChapter = (c) => setSession({ title: c.title, chapterId: c.id, queue: c.words.map((w) => wordById[w.id]) })
+
   if (session) {
     return <StudySession {...session} progress={progress} setProgress={setProgress} onExit={() => setSession(null)} />
   }
 
   return (
     <div className="screen">
-      <header className="app-header">
-        <h1>🇩🇪 Deutsch Lernen</h1>
-        <p className="muted">German flashcards with Persian pronunciation &amp; meaning</p>
-        <p className="stats-line">{learnedCount} of {allWords.length} words started · {bookmarked.length} saved</p>
+      <header className="hero">
+        <p className="hero-date">{todayLabel}</p>
+        <h1>Hallo, {LEARNER_NAME}! 👋</h1>
+        <p className="hero-sub">Ready for some German today?</p>
+        <p className="hero-enc">{encouragement.en}</p>
+        <p className="hero-enc-fa" dir="rtl" lang="fa">{encouragement.fa}</p>
       </header>
+
+      <section className="today-panel">
+        <div className="today-row">
+          <span className="today-label">🎯 Today's goal</span>
+          <span className="today-value">{Math.min(todayCount, DAILY_GOAL)} / {DAILY_GOAL} words</span>
+        </div>
+        <div className="mini-bar big"><span style={{ width: `${Math.min(100, (todayCount / DAILY_GOAL) * 100)}%` }} /></div>
+        <div className="today-row small">
+          <span>{todayCount >= DAILY_GOAL ? '🎉 Goal reached — amazing!' : `${DAILY_GOAL - todayCount} more to reach your goal`}</span>
+          <span>{streak > 0 ? `🔥 ${streak}-day streak` : 'Start your streak today!'}</span>
+        </div>
+      </section>
+
+      <div className="stat-chips">
+        <div className="chip"><strong>{learnedCount}</strong><span>of {allWords.length} learned</span></div>
+        <div className="chip"><strong>{dueWords.length}</strong><span>due today</span></div>
+        <div className="chip"><strong>{bookmarked.length}</strong><span>saved ★</span></div>
+      </div>
 
       {dueWords.length > 0 && (
         <button className="due-banner" onClick={() => setSession({ title: 'Review — due today', queue: [...dueWords] })}>
           📅 <strong>{dueWords.length} word{dueWords.length === 1 ? '' : 's'} due for review today</strong>
-          <span>Tap to start →</span>
+          <span>Start →</span>
+        </button>
+      )}
+
+      {lastChapter && (
+        <button className="continue-card" onClick={() => startChapter(lastChapter)}>
+          ▶️ <span><strong>Continue: {lastChapter.title}</strong><br /><small>Pick up where you left off</small></span>
+          <span>→</span>
         </button>
       )}
 
@@ -155,10 +208,17 @@ export default function App() {
         {chapters.map((c) => {
           const seen = c.words.filter((w) => progress[w.id]?.seen).length
           const due = c.words.filter((w) => isDue(progress[w.id])).length
+          const topics = [...new Set(c.words.map((w) => w.subsection).filter(Boolean))]
+            .map((s) => s.replace(/^[A-E]\s+/, '')).slice(0, 3).join(' · ')
           return (
-            <button key={c.id} className="chapter-card" onClick={() => setSession({ title: c.title, queue: c.words.map((w) => wordById[w.id]) })}>
-              <span className="chapter-title">{c.title}</span>
-              <span className="chapter-meta">{c.wordCount} words · {seen} started{due ? ` · ${due} due` : ''}</span>
+            <button key={c.id} className="chapter-card" onClick={() => startChapter(c)}>
+              <span className="chapter-head">
+                <span className="chapter-title">{c.title}</span>
+                {due > 0 && <span className="due-badge">{due} due</span>}
+                {seen === c.wordCount && <span className="done-badge">✓ done</span>}
+              </span>
+              <span className="chapter-topics">{topics}</span>
+              <span className="chapter-meta">{c.wordCount} words · {seen} started</span>
               <span className="mini-bar"><span style={{ width: `${(seen / c.wordCount) * 100}%` }} /></span>
             </button>
           )
@@ -176,7 +236,7 @@ export default function App() {
       )}
 
       <footer className="app-footer muted">
-        Progress is saved on this device. Add this app to your home screen to use it offline.
+        Made with ❤️ for {LEARNER_NAME} · Progress is saved on this device · Works offline once installed
       </footer>
     </div>
   )
