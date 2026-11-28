@@ -18,6 +18,8 @@ export function todayStr(offsetDays = 0) {
 export function rate(entry, rating) {
   const e = entry ? { ...entry } : { box: 0, seen: false, bookmarked: false }
   e.seen = true
+  e.lastRating = rating
+  e.lastReviewed = todayStr()
   if (rating === 'again') {
     e.box = 0
     e.due = todayStr(1)
