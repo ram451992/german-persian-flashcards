@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { chapters, allWords, wordById } from './data/index.js'
 import {
   loadProgress, saveProgress, rate, isDue,
@@ -33,9 +33,9 @@ function Example({ word }) {
   const sentence = word.exampleDe
   const core = word.german.replace(/^(der|die|das|sich|jdm\.|etw\.)\s+/i, '').split(/[\s,(]/)[0]
   const idx = core && core.length > 2 ? sentence.toLowerCase().indexOf(core.toLowerCase().slice(0, Math.max(4, core.length - 2))) : -1
-  if (idx < 0) return <p className="example" dir="ltr">{sentence}</p>
+  if (idx < 0) return <p className="example" dir="ltr" lang="de" translate="no">{sentence}</p>
   return (
-    <p className="example" dir="ltr">
+    <p className="example" dir="ltr" lang="de" translate="no">
       {sentence.slice(0, idx)}<strong>{sentence.slice(idx, idx + core.length)}</strong>{sentence.slice(idx + core.length)}
     </p>
   )
@@ -53,7 +53,7 @@ function Flashcard({ word, entry, onRate, onToggleBookmark }) {
       </div>
       <div className={`card ${flipped ? 'flipped' : ''}`} onClick={() => setFlipped(!flipped)}>
         <div className="card-face card-front">
-          <p className="german" dir="ltr">{word.german}</p>
+          <p className="german" dir="ltr" lang="de" translate="no">{word.german}</p>
           <p className="pron" dir="rtl" lang="fa">{word.pronunciationFa}</p>
           <button className="speak" onClick={(e) => { e.stopPropagation(); speak(word.german.replace(/^(sich|jdm\.|etw\.)\s+/i, '')) }}>🔊 Listen</button>
           <p className="hint">Tap card to see meaning</p>
@@ -105,8 +105,20 @@ function StudySession({ title, queue, chapterId, progress, setProgress, onExit }
     const next = { ...progress, [word.id]: e }
     setProgress(next); saveProgress(next)
   }
+  const groups = []
+  for (const w of queue) {
+    const key = w.subsection || w.chapterTitle || title
+    if (!groups.length || groups[groups.length - 1].key !== key) groups.push({ key, words: [] })
+    groups[groups.length - 1].words.push(w)
+  }
+  const rowRefs = useRef({})
+  useEffect(() => {
+    const el = rowRefs.current[queue[pos]?.id]
+    if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+  }, [pos])
+  const RATING_ICON = { again: '❌', hard: '🤔', know: '✅' }
   return (
-    <div className="screen">
+    <div className="screen study-screen">
       <div className="topbar">
         <button className="back" onClick={onExit}>← Home</button>
         <span className="session-title">{title}</span>
@@ -114,6 +126,30 @@ function StudySession({ title, queue, chapterId, progress, setProgress, onExit }
       </div>
       <div className="progress-bar"><div style={{ width: `${(pos / queue.length) * 100}%` }} /></div>
       <Flashcard key={word.id + '-' + pos} word={word} entry={progress[word.id]} onRate={handleRate} onToggleBookmark={toggleBookmark} />
+      <div className="session-list">
+        <p className="session-list-title">All words in this session — tap one to jump to it</p>
+        {groups.map((g) => (
+          <div key={g.key}>
+            <h3 className="list-subhead">{g.key}</h3>
+            {g.words.map((w) => {
+              const idx = queue.findIndex((x) => x.id === w.id)
+              const e = progress[w.id]
+              return (
+                <button key={w.id} ref={(el) => { rowRefs.current[w.id] = el }}
+                  className={`word-row ${idx === pos ? 'current' : ''}`}
+                  onClick={() => setPos(idx)}>
+                  <span dir="ltr" lang="de" translate="no">{w.german}</span>
+                  <span className="word-row-right">
+                    {e?.bookmarked && <span>★</span>}
+                    {e?.lastRating && <span>{RATING_ICON[e.lastRating]}</span>}
+                    <span dir="rtl" lang="fa">{w.meaningFa}</span>
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+        ))}
+      </div>
     </div>
   )
 }
