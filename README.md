@@ -5,7 +5,7 @@ each word shows the German word, its pronunciation written in Persian script,
 its Persian meaning, and a German example sentence.
 
 ## Features
-- 5 chapters (Kapitel 1–5), 668 words, grouped by subsection
+- 12 chapters (Kapitel 1–12), 1,630 words, grouped by subsection
 - Flashcards: tap to flip, German text-to-speech for word and sentence
 - Spaced repetition: rate each word — *Don't know* (review tomorrow),
   *Hard* (in 2 days), *Know it* (2 → 4 → 7 → 14 → 30 days)
